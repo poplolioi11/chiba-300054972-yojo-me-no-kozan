@@ -1,0 +1,51 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《養生女の子算》（館目《養生めの子ざん》，辻慶儀，天保四年，千葉大學附屬圖書館亥鼻分館，國書 300054972） / Yōjō me no kozan — Health and Everyday Arithmetic in Edo Japan (1833, Chiba 74202)",
+  "url": "https://github.com/poplolioi11/chiba-300054972-yojo-me-no-kozan/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "date-released": "2026-12-29",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of medicine in Japan",
+    "養生",
+    "Health preservation",
+    "飲食史",
+    "Food history",
+    "日常生活史",
+    "History of everyday life",
+    "健康教育",
+    "Health education",
+    "長壽",
+    "Longevity",
+    "日本史",
+    "Japanese history",
+    "江戶時代",
+    "Edo period",
+    "算術史",
+    "History of arithmetic",
+    "假名",
+    "Kana",
+    "草書",
+    "Cursive script",
+    "書籍史",
+    "Book history",
+    "數位人文",
+    "Digital humanities",
+    "養生女の子算",
+    "養生めの子ざん",
+    "Yōjō me no kozan"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300054972-yojo-me-no-kozan",
+  "license": "CC-BY-4.0"
+}
