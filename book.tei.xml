@@ -1,207 +1,207 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《養生女の子算》（館目《養生めの子ざん》，辻慶儀，天保四年，千葉大學附屬圖書館亥鼻分館，國書 300054972） / Yōjō me no kozan — Health and Everyday Arithmetic in Edo Japan (1833, Chiba 74202)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300054972-yojo-me-no-kozan/releases/tag/v0.1.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「養生めの子ざん」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300054972">74202</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〔 〕標小字、旁訓或夾註，雙行作〔右｜左〕。〖 〗暫讀，□ 未辨。 Each ab represents a column or separate heading. Paired bracket spans, including short headings and annotations, are encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="ja"><body><div><head>養生めの子ざん</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/0"/>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《養生女の子算》（館目《養生めの子ざん》，辻慶儀，天保四年，千葉大學附屬圖書館亥鼻分館，國書 300054972） / Yōjō me no kozan — Health and Everyday Arithmetic in Edo Japan (1833, Chiba 74202)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300054972-yojo-me-no-kozan/releases/tag/v0.2.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「養生めの子ざん」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300054972">74202</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〔 〕標小字、旁訓或夾註，雙行作〔右｜左〕。〖 〗暫讀，□ 未辨。 Each ab represents a column or separate heading. Paired bracket spans, including short headings and annotations, are encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="ja"><body><div><head>養生めの子ざん</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/0"/>
 <pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/1"/>
 <pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/2"/>
 <ab xml:id="c003L01" type="label" n="L01">養<hi rend="bracketed">やう</hi>生<hi rend="bracketed">じやう</hi>女<hi rend="bracketed">め</hi>の子<hi rend="bracketed">こ</hi>算<hi rend="bracketed">ざん</hi>序</ab>
-<ab xml:id="c003L02" type="column" n="L02">孝<hi rend="bracketed">かう</hi>經<hi rend="bracketed">きやう</hi>に曰く身<hi rend="bracketed">しん</hi>體<hi rend="bracketed">たい</hi>髪<hi rend="bracketed">はつ</hi>膚<hi rend="bracketed">ぷ</hi>之を父母<hi rend="bracketed">ふぼ</hi>に受く敢て毀<hi rend="bracketed">やぶ</hi>り傷<hi rend="bracketed">そこな</hi></ab>
-<ab xml:id="c003L03" type="column" n="L03">ざるは孝<hi rend="bracketed">かう</hi>の始<hi rend="bracketed">はじめ</hi>なりや万<hi rend="bracketed">ばん</hi>物<hi rend="bracketed">ぶつ</hi>の霊<hi rend="bracketed">れい</hi>たる人として孝悌<hi rend="bracketed">かうてい</hi>の心<hi rend="bracketed">こゝろ</hi>なきは</ab>
-<ab xml:id="c003L04" type="column" n="L04">禽<hi rend="bracketed">きん</hi>獸<hi rend="bracketed">じう</hi>にも劣<hi rend="bracketed">おと</hi>るべし人として人たらん事<hi rend="bracketed">こと</hi>をねがはゞ親<hi rend="bracketed">おや</hi>〻に</ab>
-<ab xml:id="c003L05" type="column" n="L05">こゝろざしを<unclear>盡</unclear><hi rend="bracketed">つくす</hi>人と始<hi rend="bracketed">な</hi>る<unclear>べ</unclear>親の志<hi rend="bracketed">こゝろざし</hi>を安んぜん事を思はゞ</ab>
-<ab xml:id="c003L06" type="column" n="L06">まづそのみ我が<hi rend="bracketed">わが</hi>命<hi rend="bracketed">いのち</hi>をながらへん事をねがふべし我が</ab>
-<ab xml:id="c003L07" type="column" n="L07">命<hi rend="bracketed">いのち</hi>をながらへん事を思はゞまづ我心<hi rend="bracketed">こゝろ</hi>を正<hi rend="bracketed">たゞし</hi>くしよく身を</ab>
-<ab xml:id="c003L08" type="column" n="L08">脩<hi rend="bracketed">おさめ</hi>て風<hi rend="bracketed">ふう</hi>寒<hi rend="bracketed">かん</hi>暑<hi rend="bracketed">しよ</hi>湿<hi rend="bracketed">しつ</hi>をよく防<hi rend="bracketed">ふせ</hi>ぎなど<unclear>に</unclear>気<hi rend="bracketed">き</hi>を配り深<hi rend="bracketed">ふか</hi>き慾<hi rend="bracketed">よく</hi></ab>
-<ab xml:id="c003L09" type="column" n="L09">まかせなる喰<hi rend="bracketed">くひ</hi>ちらし大酒<hi rend="bracketed">たいしゆ</hi>などのつゝしみ命<hi rend="bracketed">いのち</hi>を縮<hi rend="bracketed">ちゞ</hi>めず天年<hi rend="bracketed">てんねん</hi>の寿<hi rend="bracketed">じゆ</hi>を</ab>
-<ab xml:id="c003L10" type="column" n="L10">保<hi rend="bracketed">たも</hi>つべし是<hi rend="bracketed">これ</hi>親<hi rend="bracketed">おや</hi>の志<hi rend="bracketed">こゝろざし</hi>をやすんずる根<hi rend="bracketed">こん</hi>元<hi rend="bracketed">げん</hi>なり人の寿<hi rend="bracketed">じゆ</hi>に<unclear>つ</unclear>る</ab>
+<ab xml:id="c003L02" type="column" n="L02">孝<hi rend="bracketed">かう</hi>経<hi rend="bracketed">きやう</hi>に曰く身<hi rend="bracketed">しん</hi>體<hi rend="bracketed">たい</hi>髪<hi rend="bracketed">はつ</hi>膚<hi rend="bracketed">ぷ</hi>これを父母<hi rend="bracketed">ふぼ</hi>に受く敢<hi rend="bracketed"><unclear>あへ</unclear></hi>て毀<hi rend="bracketed"><unclear>そこな</unclear></hi>ひ傷<hi rend="bracketed">やぶ</hi>ら</ab>
+<ab xml:id="c003L03" type="column" n="L03">ざるは孝<hi rend="bracketed">かう</hi>の始<hi rend="bracketed">はじめ</hi>なりや万<hi rend="bracketed">ばん</hi>物<hi rend="bracketed">ぶつ</hi>の<unclear>霊</unclear><hi rend="bracketed">れい</hi>たる人として孝行<hi rend="bracketed">かうかう</hi>の心<hi rend="bracketed">こゝろ</hi>なきは</ab>
+<ab xml:id="c003L04" type="column" n="L04">禽<hi rend="bracketed">きん</hi>獸<hi rend="bracketed">じう</hi>にも劣<hi rend="bracketed">おと</hi>るべし人として人たらん事<hi rend="bracketed">こと</hi>を<unclear>おも</unclear>はゞ親<hi rend="bracketed">おや</hi><unclear>の</unclear></ab>
+<ab xml:id="c003L05" type="column" n="L05">こゝろざしを安<hi rend="bracketed">やす</hi><unclear>んずる</unclear>と始とす親の志<hi rend="bracketed">こゝろざし</hi>を<unclear>安んぜ</unclear>ん事を思はゞ</ab>
+<ab xml:id="c003L06" type="column" n="L06">子たるものゝ我<hi rend="bracketed">わたくし</hi>が全<hi rend="bracketed"><unclear>まつた</unclear></hi>からん事を<unclear>ねが</unclear>ふべし我が</ab>
+<ab xml:id="c003L07" type="column" n="L07">全<hi rend="bracketed"><unclear>まつた</unclear></hi>からん事を思<hi rend="bracketed">おも</hi>はゞまづ我心<hi rend="bracketed">こゝろ</hi>を正<hi rend="bracketed">たゞし</hi>くしよく身を</ab>
+<ab xml:id="c003L08" type="column" n="L08">脩<hi rend="bracketed">おさめ</hi><unclear>て</unclear>風<hi rend="bracketed">ふう</hi>寒<hi rend="bracketed">かん</hi>暑<hi rend="bracketed">しよ</hi>湿<hi rend="bracketed">しつ</hi>およ<unclear>び侵</unclear><hi rend="bracketed"><unclear>おか</unclear></hi>さ<unclear>れ</unclear>など<unclear>無</unclear><hi rend="bracketed"><unclear>な</unclear></hi>き<unclear>や</unclear><unclear>延</unclear><hi rend="bracketed">のび</hi><unclear>ときなど</unclear>深<hi rend="bracketed">ふか</hi><unclear>さけ</unclear><unclear>溺</unclear><hi rend="bracketed"><unclear>のぞ</unclear></hi></ab>
+<ab xml:id="c003L09" type="column" n="L09">まず大食<hi rend="bracketed"><unclear>たいしよく</unclear></hi>大酒<hi rend="bracketed">たいしゆ</hi>などのために命<hi rend="bracketed">いのち</hi>を縮<hi rend="bracketed">ちゞ</hi>めず天年<hi rend="bracketed">てんねん</hi>の寿<hi rend="bracketed">じゆ</hi>を</ab>
+<ab xml:id="c003L10" type="column" n="L10">保<hi rend="bracketed">たも</hi>つべし是<hi rend="bracketed">これ</hi>親<hi rend="bracketed">おや</hi>の志<hi rend="bracketed">こゝろざし</hi>を<unclear>や</unclear>す<unclear>んずる</unclear>根<hi rend="bracketed">こん</hi>元<hi rend="bracketed">げん</hi>なり人の<unclear>禀受</unclear><hi rend="bracketed">うけえ</hi>たる</ab>
 <pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/3"/>
-<ab xml:id="c004R01" type="column" n="R01">天<hi rend="bracketed">てん</hi>地<hi rend="bracketed">ち</hi>の福<hi rend="bracketed">ふく</hi>禄<hi rend="bracketed">ろく</hi>寿<hi rend="bracketed">じゆ</hi>は天<hi rend="bracketed">てん</hi>命<hi rend="bracketed">めい</hi>の定<hi rend="bracketed">さだま</hi>りありて人<hi rend="bracketed">じん</hi>力<hi rend="bracketed">りき</hi>にて延<hi rend="bracketed">のばし</hi>縮<hi rend="bracketed">ちゞむる</hi>の</ab>
-<ab xml:id="c004R02" type="column" n="R02">ならぬものとおもふ人多<hi rend="bracketed">おほ</hi>し是を知<hi rend="bracketed">しら</hi>ずといふにあら<unclear>ざ</unclear>れ</ab>
-<ab xml:id="c004R03" type="column" n="R03">ども人<hi rend="bracketed">じん</hi>力<hi rend="bracketed">りき</hi>つくして出<hi rend="bracketed">で</hi>来<hi rend="bracketed">き</hi>ずとも又善を勉<hi rend="bracketed">つとめ</hi>るを<unclear>勇</unclear><hi rend="bracketed">ゆう</hi>といへり</ab>
-<ab xml:id="c004R04" type="column" n="R04">親<hi rend="bracketed">おや</hi>の志<hi rend="bracketed">こゝろざし</hi>を安<hi rend="bracketed">やす</hi>んじ万善<hi rend="bracketed">ばんぜん</hi>の長<hi rend="bracketed">ちやう</hi>たる孝<hi rend="bracketed">かう</hi>の道をはげむときは親</ab>
-<ab xml:id="c004R05" type="column" n="R05">もよろこびなを身も強<hi rend="bracketed">つよ</hi>く長<hi rend="bracketed">ちやう</hi>生<hi rend="bracketed">せい</hi>する事白<hi rend="bracketed">しろ</hi>き掌<hi rend="bracketed">たなごゝろ</hi>を</ab>
-<ab xml:id="c004R06" type="column" n="R06">見るがごとくなる故<hi rend="bracketed">ゆゑ</hi>女<hi rend="bracketed">め</hi>の子<hi rend="bracketed">こ</hi>算<hi rend="bracketed">ざん</hi>とまうす</ab>
+<ab xml:id="c004R01" type="column" n="R01">天<hi rend="bracketed">てん</hi>然<hi rend="bracketed">ねん</hi>の福<hi rend="bracketed">ふく</hi>禄<hi rend="bracketed">ろく</hi>寿<hi rend="bracketed">じゆ</hi>は天<hi rend="bracketed">てん</hi>命<hi rend="bracketed">めい</hi>の定<hi rend="bracketed">さだま</hi>りありて人<hi rend="bracketed">じん</hi>力<hi rend="bracketed">りき</hi>を延<hi rend="bracketed">のび</hi>縮<hi rend="bracketed">ちゞ<unclear>み</unclear></hi>の</ab>
+<ab xml:id="c004R02" type="column" n="R02">ならぬものとおもふ人多<hi rend="bracketed">おほ</hi>し<unclear>さと</unclear>知<hi rend="bracketed">し</hi>らずといふはあらざれ</ab>
+<ab xml:id="c004R03" type="column" n="R03">ども人<hi rend="bracketed">じん</hi>力<hi rend="bracketed">りき</hi>にて出<hi rend="bracketed">で</hi>来<hi rend="bracketed">き</hi>る事も又多し勉<hi rend="bracketed">つとめ</hi>て身を全<hi rend="bracketed">まつた</hi>し</ab>
+<ab xml:id="c004R04" type="column" n="R04">親<hi rend="bracketed">おや</hi>の志<hi rend="bracketed">こゝろざし</hi>を安<hi rend="bracketed">やす</hi>んじ万善<hi rend="bracketed">ばんぜん</hi>の長<hi rend="bracketed">ちやう</hi>たる孝<hi rend="bracketed">かう</hi>の道をはづさずは親</ab>
+<ab xml:id="c004R05" type="column" n="R05">もよろこび子も悦<hi rend="bracketed">こゝろよ</hi>く長生<hi rend="bracketed">ちやうせい</hi>する事白晝<hi rend="bracketed"><unclear>はくちう</unclear></hi>に掌<hi rend="bracketed">たなごゝろ</hi>を</ab>
+<ab xml:id="c004R06" type="column" n="R06">見るがごとくなる故<hi rend="bracketed"><unclear>ゆへ</unclear></hi>女<hi rend="bracketed">め</hi>の子<hi rend="bracketed">こ</hi>算<hi rend="bracketed">ざん</hi>と<unclear>まうす</unclear></ab>
 <ab xml:id="c004R07" type="column" n="R07">辻慶儀</ab>
 <ab xml:id="c004L01" type="label" n="L01">養<hi rend="bracketed">やう</hi>生<hi rend="bracketed">じやう</hi>めの子ざん</ab>
-<ab xml:id="c004L02" type="column" n="L02">中<hi rend="bracketed">ちう</hi>庸<hi rend="bracketed">よう</hi>に曰<hi rend="bracketed">いは</hi>く。天<hi rend="bracketed">てん</hi>の命<hi rend="bracketed">めい</hi>ずるを之を性<hi rend="bracketed">せい</hi>といふ性に率<hi rend="bracketed">したが</hi>ふ之を</ab>
-<ab xml:id="c004L03" type="column" n="L03">道<hi rend="bracketed">みち</hi>といふ道<hi rend="bracketed">みち</hi>を脩<hi rend="bracketed">おさむ</hi>るこれを教<hi rend="bracketed">をしへ</hi>といふと天は万<hi rend="bracketed">ばん</hi>物<hi rend="bracketed">ぶつ</hi>を生<hi rend="bracketed">うみ</hi></ab>
-<ab xml:id="c004L04" type="column" n="L04">出<hi rend="bracketed">いだ</hi>し萬物を安<hi rend="bracketed">やす</hi>んじたまふ事聖<hi rend="bracketed">せい</hi>人<hi rend="bracketed">じん</hi>の子を育<hi rend="bracketed">そだて</hi>たまふ</ab>
-<ab xml:id="c004L05" type="column" n="L05">美<hi rend="bracketed">よう</hi>にて天地に陰<hi rend="bracketed">いん</hi>陽<hi rend="bracketed">やう</hi>五行の徳ありて目にもみへず耳</ab>
-<ab xml:id="c004L06" type="column" n="L06">にもきこえねどもその徳天地に充滿<hi rend="bracketed">じうまん</hi>して万物に</ab>
-<ab xml:id="c004L07" type="column" n="L07">その徳<hi rend="bracketed">とく</hi>をほどこしおの〳〵にあたふるを命<hi rend="bracketed">めい</hi>といふ万物に</ab>
-<ab xml:id="c004L08" type="column" n="L08">稟<hi rend="bracketed">うけ</hi>たるところを性といふれども稟<hi rend="bracketed">うけ</hi>る其物の分<hi rend="bracketed">わか</hi>れ</ab>
-<ab xml:id="c004L09" type="column" n="L09">大小厚<hi rend="bracketed">こう</hi>薄<hi rend="bracketed">はく</hi>清<hi rend="bracketed">せい</hi>濁<hi rend="bracketed">だく</hi>ありて己<hi rend="bracketed">おの</hi>が分<hi rend="bracketed">ぶん</hi>際<hi rend="bracketed">ざい</hi>ならふと云なり</ab>
-<ab xml:id="c004L10" type="column" n="L10">古<hi rend="bracketed">こ</hi>歌<hi rend="bracketed">か</hi>にはるさめのふるをそのまゝ<unclear>柳</unclear>絲なり<unclear>花</unclear>なる</ab>
+<ab xml:id="c004L02" type="column" n="L02">中<hi rend="bracketed">ちう</hi>庸<hi rend="bracketed">よう</hi>に曰<hi rend="bracketed">いは</hi>く。天<hi rend="bracketed">てん</hi>の命<hi rend="bracketed">めい</hi><unclear>ず</unclear>る<unclear>これ</unclear>を性<hi rend="bracketed">せい</hi>といふ性を率<hi rend="bracketed">したが</hi>ふ<unclear>これ</unclear>を</ab>
+<ab xml:id="c004L03" type="column" n="L03">道<hi rend="bracketed">みち</hi>といふ道<hi rend="bracketed">みち</hi>を脩<hi rend="bracketed">おさむ</hi>るこれを教<hi rend="bracketed">をしへ</hi>といふ天万<hi rend="bracketed">ばん</hi>物<hi rend="bracketed">ぶつ</hi>を生<hi rend="bracketed">うみ</hi></ab>
+<ab xml:id="c004L04" type="column" n="L04">出<hi rend="bracketed">いだ</hi>し萬物を養<hi rend="bracketed"><unclear>やしな</unclear></hi>ひたまふ事<unclear>聖</unclear><hi rend="bracketed">せい</hi>人<hi rend="bracketed">じん</hi>の子を育<hi rend="bracketed">そだて</hi>たまふ<unclear>に</unclear></ab>
+<ab xml:id="c004L05" type="column" n="L05">異<hi rend="bracketed">こと</hi>ならず天に陰<hi rend="bracketed">いん</hi>陽<hi rend="bracketed">やう</hi>五行の徳ありて目にもみへず耳</ab>
+<ab xml:id="c004L06" type="column" n="L06">にもきこえねどもその徳天地に充満<hi rend="bracketed">じうまん</hi>して万物に</ab>
+<ab xml:id="c004L07" type="column" n="L07">その徳<hi rend="bracketed">とく</hi>をくだしお<unclear>く人</unclear>に<unclear>これ</unclear>あるを命<hi rend="bracketed">めい</hi>といふ万物に</ab>
+<ab xml:id="c004L08" type="column" n="L08">稟<hi rend="bracketed">うけ</hi>る<unclear>ところ</unclear>を性といふされども稟<hi rend="bracketed">うく</hi>る<unclear>其</unclear>物の<unclear>秀</unclear><hi rend="bracketed"><unclear>しう</unclear></hi>により</ab>
+<ab xml:id="c004L09" type="column" n="L09">大小厚<hi rend="bracketed">こう</hi>薄<hi rend="bracketed">はく</hi>清<hi rend="bracketed">せい</hi>濁<hi rend="bracketed">だく</hi>ありて己<hi rend="bracketed">おの</hi>が分<hi rend="bracketed">ぶん</hi>際<hi rend="bracketed"><unclear>ざい</unclear></hi>な<unclear>どはこ</unclear>となる</ab>
+<ab xml:id="c004L10" type="column" n="L10">古<hi rend="bracketed">こ</hi>歌<hi rend="bracketed">か</hi>にはるさめのわざを<unclear>そゝぐ</unclear><unclear>柳</unclear>絲<unclear>ぞと</unclear>なる</ab>
 <pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/4"/>
-<ab xml:id="c005R01" type="column" n="R01">くさ木のおなじ雨ふるがごとく天より命<hi rend="bracketed">めい</hi>ぜられて</ab>
-<ab xml:id="c005R02" type="column" n="R02">心〻の性<hi rend="bracketed">せい</hi>は平等<hi rend="bracketed">びやうどう</hi>一枚<hi rend="bracketed">まい</hi>なれどもうくる方の分限<hi rend="bracketed">ぶんげん</hi></ab>
-<ab xml:id="c005R03" type="column" n="R03">おなじからず故<hi rend="bracketed">ゆへ</hi>におの〳〵その分限にて過不及<hi rend="bracketed">くわふぎう</hi>のなきさまを</ab>
-<ab xml:id="c005R04" type="column" n="R04">守<hi rend="bracketed">まも</hi>り行<hi rend="bracketed">おこな</hi>ふを性にしたがふの道<hi rend="bracketed">みち</hi>といふその</ab>
-<ab xml:id="c005R05" type="column" n="R05">過不及<hi rend="bracketed">あまりたらず</hi>のなきやうにするを聖<hi rend="bracketed">せい</hi>賢<hi rend="bracketed">けん</hi>のをしへによりて</ab>
-<ab xml:id="c005R06" type="column" n="R06">志<hi rend="bracketed">こゝろざし</hi>くらべし是<hi rend="bracketed">かく</hi>の如<hi rend="bracketed">ごと</hi>きの道<hi rend="bracketed">どう</hi>理<hi rend="bracketed">り</hi>をよく〳〵守り妄<hi rend="bracketed">みだり</hi></ab>
-<ab xml:id="c005R07" type="column" n="R07">にせず行<hi rend="bracketed">おこな</hi>へば皆<hi rend="bracketed">みな</hi>其分限の天<hi rend="bracketed">てん</hi>寿<hi rend="bracketed">じゆ</hi>を保<hi rend="bracketed">たも</hi>つべし</ab>
-<ab xml:id="c005R08" type="column" n="R08">天寿といへば寿<hi rend="bracketed">じゆ</hi>命<hi rend="bracketed">めう</hi>の長<hi rend="bracketed">ちやう</hi>短<hi rend="bracketed">たん</hi>は定<hi rend="bracketed">さだま</hi>りたるものにて</ab>
-<ab xml:id="c005R09" type="column" n="R09">延<hi rend="bracketed">のび</hi>も縮<hi rend="bracketed">ちゞま</hi>もならぬものと思<hi rend="bracketed">おも</hi>ふ人多しそれは道理<hi rend="bracketed">どうり</hi></ab>
-<ab xml:id="c005R10" type="column" n="R10">不案内なり私<hi rend="bracketed">わたし</hi>といへども二千歳と寿<hi rend="bracketed">うけ</hi>しもの</ab>
-<ab xml:id="c005L01" type="column" n="L01">何<hi rend="bracketed">なに</hi>ほど養<hi rend="bracketed">やうじやう</hi>生すとて八千歳までと長<hi rend="bracketed">ちやう</hi>寿<hi rend="bracketed">じゆ</hi>することの有</ab>
-<ab xml:id="c005L02" type="column" n="L02">あらじと二十歳の天<hi rend="bracketed">てん</hi>寿<hi rend="bracketed">じゆ</hi>を四十才や五十才までは養</ab>
-<ab xml:id="c005L03" type="column" n="L03">生の仕やうにて延<hi rend="bracketed">のび</hi>るなり先<hi rend="bracketed">まづ</hi>第一の養生は天の命を</ab>
-<ab xml:id="c005L04" type="column" n="L04">うくる事をよく〳〵合<hi rend="bracketed">が</hi>点<hi rend="bracketed">てん</hi>すべきなり天の命<hi rend="bracketed">めい</hi>といふは</ab>
-<ab xml:id="c005L05" type="column" n="L05">上<hi rend="bracketed">うへ</hi>より下<hi rend="bracketed">しも</hi>へ下<hi rend="bracketed">げ</hi>知<hi rend="bracketed">ぢ</hi>あるを命といふたとへば穀<hi rend="bracketed">こく</hi>に善あつて</ab>
-<ab xml:id="c005L06" type="column" n="L06"><unclear>皆</unclear><hi rend="bracketed">みな</hi>は何<hi rend="bracketed">なに</hi><unclear>草</unclear>おなじとも命ぜらるゝは大穀<hi rend="bracketed">さうやく</hi>は大福<hi rend="bracketed">たいふく</hi>と</ab>
-<ab xml:id="c005L07" type="column" n="L07">小なる小穀は小福をうくるがごとし性<hi rend="bracketed">せい</hi>の厚<hi rend="bracketed">あつ</hi>薄<hi rend="bracketed">うすく</hi>に</ab>
-<ab xml:id="c005L08" type="column" n="L08">天<hi rend="bracketed">てん</hi>禄<hi rend="bracketed">ろく</hi>にも厚薄あり性の厚<hi rend="bracketed">あつ</hi>きは有<hi rend="bracketed">り</hi>徳の明<unclear>秀</unclear>を</ab>
-<ab xml:id="c005L09" type="column" n="L09">うけて根<hi rend="bracketed">こん</hi>気<hi rend="bracketed">き</hi>力<hi rend="bracketed">りき</hi>量<hi rend="bracketed">りやう</hi>も強く寿<hi rend="bracketed">じゆ</hi>命<hi rend="bracketed">めう</hi>もながく食禄<hi rend="bracketed">しよくろく</hi>も</ab>
-<ab xml:id="c005L10" type="column" n="L10">多<hi rend="bracketed">おほ</hi>し性のうすきは其<hi rend="bracketed">その</hi>裏<hi rend="bracketed">うら</hi>にて智も淺く根気力</ab>
+<ab xml:id="c005R01" type="column" n="R01">く<unclear>さ木</unclear>のお<unclear>けのそゝぐとい</unclear>ふがごとく天より命<hi rend="bracketed">めい</hi>ぜられて</ab>
+<ab xml:id="c005R02" type="column" n="R02">ところの性<hi rend="bracketed">せい</hi>は平等<hi rend="bracketed">びやうどう</hi>一枚<hi rend="bracketed">まい</hi>なれどもうくる方の分限<hi rend="bracketed">ぶんげん</hi></ab>
+<ab xml:id="c005R03" type="column" n="R03">お<unclear>よび請</unclear><hi rend="bracketed">うく</hi><unclear>るときは</unclear>その分限を過<hi rend="bracketed">くわ</hi>不及<hi rend="bracketed">ふぎう</hi>のな<unclear>きやう</unclear></ab>
+<ab xml:id="c005R04" type="column" n="R04">に守<hi rend="bracketed">まも</hi>り行<hi rend="bracketed">おこな</hi>ふを性にしたがふの<unclear>道といふ</unclear>その</ab>
+<ab xml:id="c005R05" type="column" n="R05">過不及<hi rend="bracketed">あまりたらず</hi>のなきやうにするを聖<hi rend="bracketed">せい</hi>賢<hi rend="bracketed">けん</hi>のをしへといふよろ<unclear>づ</unclear></ab>
+<ab xml:id="c005R06" type="column" n="R06"><unclear>惡</unclear>く<unclear>はな</unclear>し<unclear>是</unclear><hi rend="bracketed">かく</hi>の如<hi rend="bracketed">ごと</hi>きは道<hi rend="bracketed">だう</hi>理<hi rend="bracketed">り</hi>をよく〳〵<unclear>考</unclear><hi rend="bracketed"><unclear>かんがへ</unclear></hi></ab>
+<ab xml:id="c005R07" type="column" n="R07">て守<hi rend="bracketed">まも</hi>り行<hi rend="bracketed">おこな</hi>へば<unclear>銘</unclear><hi rend="bracketed">めい</hi><unclear>〻</unclear>分限の天<hi rend="bracketed">てん</hi>寿<hi rend="bracketed">じゆ</hi>を保<hi rend="bracketed">たも</hi>つべし</ab>
+<ab xml:id="c005R08" type="column" n="R08">天寿といへば寿<hi rend="bracketed">じゆ</hi>命<hi rend="bracketed">めう</hi>の長<hi rend="bracketed">ちやう</hi>短<hi rend="bracketed">たん</hi>は定<hi rend="bracketed">さだま</hi><unclear>りた</unclear>るものにて</ab>
+<ab xml:id="c005R09" type="column" n="R09">延<hi rend="bracketed">のび</hi>も縮<hi rend="bracketed">ちゞ</hi>もならぬものと思<hi rend="bracketed">おも</hi>ふ人多しそれは道理<hi rend="bracketed">だうり</hi></ab>
+<ab xml:id="c005R10" type="column" n="R10">不<unclear>案内</unclear>なり然<hi rend="bracketed">しか</hi>といへども二十歳と<unclear>寿</unclear><unclear>請</unclear><hi rend="bracketed">うけ</hi><unclear>し</unclear>もの</ab>
+<ab xml:id="c005L01" type="column" n="L01">何<hi rend="bracketed">なに</hi>ほど養生<hi rend="bracketed">やうじやう</hi>すとても八十歳までと長<hi rend="bracketed">ちやう</hi>寿<hi rend="bracketed">じゆ</hi>することの<unclear>有</unclear></ab>
+<ab xml:id="c005L02" type="column" n="L02">あ<unclear>れ</unclear>ど二十歳の天<hi rend="bracketed">てん</hi>寿<hi rend="bracketed">じゆ</hi>を四十才や五十才までは養</ab>
+<ab xml:id="c005L03" type="column" n="L03">生の仕やうにて延<hi rend="bracketed">のび</hi>るなり先<hi rend="bracketed">まづ</hi><unclear>第一</unclear>の養生は天の命を</ab>
+<ab xml:id="c005L04" type="column" n="L04"><unclear>いふ</unclear>事をよく合<hi rend="bracketed">が</hi>点<hi rend="bracketed">てん</hi>すべきなり天の命<hi rend="bracketed">めい</hi>といふは</ab>
+<ab xml:id="c005L05" type="column" n="L05">上<hi rend="bracketed"><unclear>うへ</unclear></hi>より下<hi rend="bracketed">しも</hi>へ下<hi rend="bracketed">げ</hi>知<hi rend="bracketed">ぢ</hi>あるを命といふたとへば家<hi rend="bracketed">いへ</hi>に主あつて</ab>
+<ab xml:id="c005L06" type="column" n="L06"><unclear>臣</unclear><hi rend="bracketed">しん</hi>は何事<hi rend="bracketed">なにごと</hi><unclear>かによりて</unclear>命ぜらるゝに大役<hi rend="bracketed"><unclear>たい</unclear>やく</hi>には大禄<hi rend="bracketed">たいろく</hi>を</ab>
+<ab xml:id="c005L07" type="column" n="L07"><unclear>あたへ</unclear>小役には小禄を<unclear>下さ</unclear>るゝがごとく性<hi rend="bracketed">せい</hi>の厚<hi rend="bracketed">あつ</hi>薄<hi rend="bracketed">うす<unclear>き</unclear></hi>は</ab>
+<ab xml:id="c005L08" type="column" n="L08">天禄<hi rend="bracketed">てんろく</hi>にも厚薄あり性の厚<hi rend="bracketed">あつ</hi>きは有<hi rend="bracketed">ゆう</hi>徳の明<unclear>秀</unclear>を</ab>
+<ab xml:id="c005L09" type="column" n="L09">うけて根<hi rend="bracketed">こん</hi>気<hi rend="bracketed">き</hi>力<hi rend="bracketed">りき</hi>量<hi rend="bracketed">りやう</hi>も強く寿<hi rend="bracketed">じゆ</hi>命<hi rend="bracketed">めう</hi><unclear>も</unclear>ながく食禄<hi rend="bracketed">しよくろく</hi>も</ab>
+<ab xml:id="c005L10" type="column" n="L10">多<hi rend="bracketed">おほ</hi>し性のうすきは其<hi rend="bracketed">その</hi>裏<hi rend="bracketed">うら</hi>にて智も<unclear>淺</unclear>く根気力</ab>
 <pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/5"/>
-<ab xml:id="c006R01" type="column" n="R01">量<hi rend="bracketed">りやう</hi>もうすく短命<hi rend="bracketed">たんめい</hi>にて食禄<hi rend="bracketed">しよくろく</hi>もすくなし男女とも幼<hi rend="bracketed">よう</hi></ab>
-<ab xml:id="c006R02" type="column" n="R02">少<hi rend="bracketed">しやう</hi>よりそだゝぬものあり長生<hi rend="bracketed">ながいき</hi>するものあり人々天賦<hi rend="bracketed">てんぷ</hi>の</ab>
-<ab xml:id="c006R03" type="column" n="R03">寿命<hi rend="bracketed">じゆめう</hi>は人力のおよばぬところなれどひとへに養生の</ab>
-<ab xml:id="c006R04" type="column" n="R04">仕やうによらざれば長生<hi rend="bracketed">ちやうせい</hi>すべきものも短命<hi rend="bracketed">たんめい</hi>なるもの</ab>
+<ab xml:id="c006R01" type="column" n="R01"><unclear>量</unclear><hi rend="bracketed"><unclear>りやう</unclear></hi>も<unclear>よは</unclear>く短命<hi rend="bracketed">たんめい</hi>にて食禄<hi rend="bracketed">しよくろく</hi>もすくなし<unclear>中にも</unclear>幼<hi rend="bracketed">よう</hi></ab>
+<ab xml:id="c006R02" type="column" n="R02">少<hi rend="bracketed">しやう</hi>よりそ<unclear>だゝ</unclear>ぬものあり長生<hi rend="bracketed">ながいき</hi>するものあり<unclear>人々</unclear>天<unclear>賦</unclear><hi rend="bracketed">てん<unclear>ぷ</unclear></hi>の</ab>
+<ab xml:id="c006R03" type="column" n="R03">寿命<hi rend="bracketed">じゆめう</hi>は人力のおよぶところ<unclear>に</unclear>あらざれども養生の</ab>
+<ab xml:id="c006R04" type="column" n="R04">仕やうをしらざれば長生<hi rend="bracketed">ちやうせい</hi>すべきものも短命<hi rend="bracketed">たんめい</hi>なるもの</ab>
 <ab xml:id="c006R05" type="column" n="R05">多<hi rend="bracketed">おほ</hi>し短命<hi rend="bracketed">たんめい</hi>なるべきものも長生<hi rend="bracketed">ながいき</hi>するものあり養生を</ab>
-<ab xml:id="c006R06" type="column" n="R06">せずして天寿を損<hi rend="bracketed">そん</hi>じ短命<hi rend="bracketed">たんめい</hi>ならば父母<hi rend="bracketed">ふぼ</hi>へ不孝<hi rend="bracketed">ふかう</hi>なるべ</ab>
-<ab xml:id="c006R07" type="column" n="R07">し養生の仕様<hi rend="bracketed">しやう</hi>は三ツありその一ツはこゝろの</ab>
-<ab xml:id="c006R08" type="column" n="R08">養生又一ツは身の養生又一ツは食事<hi rend="bracketed">しよくじ</hi>の養生と</ab>
+<ab xml:id="c006R06" type="column" n="R06">せずと天寿を損<hi rend="bracketed">そこな</hi>ひ短命<hi rend="bracketed">たんめい</hi>な<unclear>るれど</unclear>父母<hi rend="bracketed">ふぼ</hi>へ不孝<hi rend="bracketed">ふかう</hi>なるべ</ab>
+<ab xml:id="c006R07" type="column" n="R07">し養生の仕様<hi rend="bracketed">しやう</hi>に<unclear>三</unclear>つの<unclear>品</unclear>ありその一つはこゝろの</ab>
+<ab xml:id="c006R08" type="column" n="R08">養生<unclear>なりと</unclear>一つは身の養生又一つは食事<hi rend="bracketed">しよくじ</hi>の養生と</ab>
 <ab xml:id="c006R09" type="column" n="R09">心<hi rend="bracketed">こゝろ</hi>の養生</ab>
-<ab xml:id="c006R10" type="column" n="R10">心の養生は志<hi rend="bracketed">こゝろざし</hi>を誠<hi rend="bracketed">まこと</hi>にし心を正<hi rend="bracketed">たゞ</hi>しくする事<hi rend="bracketed">こと</hi>にて</ab>
-<ab xml:id="c006L01" type="column" n="L01"><unclear>情</unclear><hi rend="bracketed">じやう</hi>も心も同じくよろしき事を養生の<unclear>初</unclear><hi rend="bracketed">はじめ</hi>なり心</ab>
-<ab xml:id="c006L02" type="column" n="L02">一身の主<hi rend="bracketed">あるじ</hi>なる故體<hi rend="bracketed">からだ</hi>は家来<hi rend="bracketed">けらい</hi>のごとく心よろしき人の徳と夫</ab>
-<ab xml:id="c006L03" type="column" n="L03">されば耳<hi rend="bracketed">じ</hi>目<hi rend="bracketed">もく</hi>口鼻<hi rend="bracketed">こうび</hi>に私<hi rend="bracketed">わたくし</hi>なし心の性を失<hi rend="bracketed">うしな</hi>はざるを心</ab>
-<ab xml:id="c006L04" type="column" n="L04">を公<hi rend="bracketed">おほやけ</hi>と云ふべし心を公にするは自<hi rend="bracketed">みづか</hi>らの欲<hi rend="bracketed">よく</hi>を</ab>
-<ab xml:id="c006L05" type="column" n="L05">せずして天<hi rend="bracketed">てん</hi>理<hi rend="bracketed">り</hi>の當<hi rend="bracketed">たう</hi>然<hi rend="bracketed">ぜん</hi>に從<hi rend="bracketed">したが</hi>ふをいふ天理の當然とは人</ab>
-<ab xml:id="c006L06" type="column" n="L06">とは何事<hi rend="bracketed">なにごと</hi>によらず一念<hi rend="bracketed">いちねん</hi>心<hi rend="bracketed">しん</hi>の發<hi rend="bracketed">はつ</hi>する所の己<hi rend="bracketed">おのれ</hi>が心とお</ab>
-<ab xml:id="c006L07" type="column" n="L07">もへば先祖<hi rend="bracketed">せんぞ</hi>と親<hi rend="bracketed">おや</hi>の心をこゝろとすれば心廣<hi rend="bracketed">ひろ</hi>く體<hi rend="bracketed">たい</hi>○</ab>
-<ab xml:id="c006L08" type="column" n="L08"><unclear>ゆたか</unclear>にして天寿をよく保<hi rend="bracketed">たも</hi>つべしかくのごとくせず心の</ab>
-<ab xml:id="c006L09" type="column" n="L09">欲をほしきまゝに耳目<hi rend="bracketed">じもく</hi>口鼻<hi rend="bracketed">こうび</hi>を利<hi rend="bracketed">り</hi>するものは日々衰<hi rend="bracketed">おとろ</hi>へ</ab>
-<ab xml:id="c006L10" type="column" n="L10">寿命ちゞみ短命<hi rend="bracketed">たんめい</hi>となるなり又心づかひにて寿</ab>
+<ab xml:id="c006R10" type="column" n="R10">心の養生は志<hi rend="bracketed">こゝろざし</hi>を誠<hi rend="bracketed">まこと</hi>にし心を正<hi rend="bracketed">たゞ</hi>し<unclear>う</unclear>すといふ事<hi rend="bracketed">こと</hi>と</ab>
+<ab xml:id="c006L01" type="column" n="L01"><unclear>些</unclear><hi rend="bracketed"><unclear>ちつと</unclear></hi>も<unclear>わすれず</unclear>能<hi rend="bracketed">よく</hi>く<unclear>守</unclear>るべし心は養生の<unclear>初</unclear><hi rend="bracketed"><unclear>はじめ</unclear></hi>なり心</ab>
+<ab xml:id="c006L02" type="column" n="L02">一身の主<hi rend="bracketed">あるじ</hi>なる故體<hi rend="bracketed">からだ</hi>は家来<hi rend="bracketed">けらい</hi>のごとく心よ<unclear>く其の</unclear>徳を失</ab>
+<ab xml:id="c006L03" type="column" n="L03">ざれば耳<hi rend="bracketed">じ</hi>目<hi rend="bracketed">もく</hi>口鼻<hi rend="bracketed">こうび</hi>は私<hi rend="bracketed">わたくし</hi>なし心の性を失<hi rend="bracketed">うしな</hi>はざるやうに心</ab>
+<ab xml:id="c006L04" type="column" n="L04">を公<hi rend="bracketed">おほやけ</hi>にすべし心を公にすれば自<hi rend="bracketed">し</hi>と一身の<unclear>規律</unclear><hi rend="bracketed"><unclear>きりつ</unclear></hi>を</ab>
+<ab xml:id="c006L05" type="column" n="L05">せずと天<hi rend="bracketed">てん</hi>理<hi rend="bracketed">り</hi>の當<hi rend="bracketed">たう</hi>然<hi rend="bracketed">ぜん</hi>に從<hi rend="bracketed">したが</hi>ふといふ天理の當然<unclear>に從ふ</unclear></ab>
+<ab xml:id="c006L06" type="column" n="L06">とは何事<hi rend="bracketed">なにごと</hi>によらず一念<hi rend="bracketed">いちねん</hi>心<hi rend="bracketed">しん</hi>の發<hi rend="bracketed">はつ</hi>する所の己<hi rend="bracketed">おのれ</hi>が心をお</ab>
+<ab xml:id="c006L07" type="column" n="L07">さへて先祖<hi rend="bracketed">せんぞ</hi>と親<hi rend="bracketed">おや</hi>の心をこゝろとすれば心廣<hi rend="bracketed">ひろ</hi>く體<hi rend="bracketed">たい</hi><unclear>ゆ</unclear></ab>
+<ab xml:id="c006L08" type="column" n="L08">たかにして天寿をよく保<hi rend="bracketed">たも</hi>つべしか<unclear>くのごと</unclear>くせず心乃</ab>
+<ab xml:id="c006L09" type="column" n="L09">徳をうしなへば耳目<hi rend="bracketed">じもく</hi>口鼻<hi rend="bracketed">こうび</hi>に<unclear>我</unclear><hi rend="bracketed">わが</hi>すきありて日々<unclear>慾</unclear><hi rend="bracketed"><unclear>よく</unclear></hi>を</ab>
+<ab xml:id="c006L10" type="column" n="L10">寿命をちゞめ短命<hi rend="bracketed">たんめい</hi>となるなり又心づかひ<unclear>ほど</unclear>寿</ab>
 <pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/6"/>
-<ab xml:id="c007R01" type="column" n="R01">命<hi rend="bracketed">めう</hi>のびはなし心<hi rend="bracketed">こゝろ</hi>づかひせぬがよしといふ人多<hi rend="bracketed">おほ</hi>し至極<hi rend="bracketed">しごく</hi></ab>
-<ab xml:id="c007R02" type="column" n="R02">尤<hi rend="bracketed">もつとも</hi>なり無<hi rend="bracketed">む</hi><unclear>用</unclear>なる心づかひする性分<hi rend="bracketed">しやうぶん</hi>は心づかひせまじ</ab>
-<ab xml:id="c007R03" type="column" n="R03">とおもふほど猶<hi rend="bracketed">なほ</hi>心づかひなり尤心づかひは却つての事あり</ab>
+<ab xml:id="c007R01" type="column" n="R01">命<hi rend="bracketed">めう</hi>のどくはなし心<hi rend="bracketed">こゝろ</hi>づかひせぬがよしといふ人多<hi rend="bracketed">おほ</hi>し至極<hi rend="bracketed">しごく</hi></ab>
+<ab xml:id="c007R02" type="column" n="R02">尤<hi rend="bracketed">もつとも</hi>なり<unclear>然</unclear>しながら心づかひする性分<hi rend="bracketed">しやうぶん</hi>は心づかひせまじ</ab>
+<ab xml:id="c007R03" type="column" n="R03">とおもふ<unclear>ほど</unclear>猶<hi rend="bracketed">なほ</hi>心づかひなり尤心づかひに弐つの<unclear>品</unclear>あり</ab>
 <ab xml:id="c007R04" type="column" n="R04">何程<hi rend="bracketed">なにほど</hi>心づかひしても天理<hi rend="bracketed">てんり</hi>の當然<hi rend="bracketed">たうぜん</hi>を守<hi rend="bracketed">まも</hi>れば寿命<hi rend="bracketed">じゆめう</hi>を</ab>
-<ab xml:id="c007R05" type="column" n="R05">縮<hi rend="bracketed">ちゞむ</hi>る事なしとあれど天理の當然を守らず己<hi rend="bracketed">おのれ</hi>が身勝</ab>
-<ab xml:id="c007R06" type="column" n="R06">手の心づかひをするゆゑ天の憎<hi rend="bracketed">にく</hi>しみをうけて寿命を</ab>
-<ab xml:id="c007R07" type="column" n="R07">ちゞめ短命<hi rend="bracketed">たんめい</hi>なる事氷<hi rend="bracketed">こほり</hi>をふむがごとし恐<hi rend="bracketed">おそ</hi>るべし</ab>
-<ab xml:id="c007R08" type="column" n="R08">慎しむべし</ab>
+<ab xml:id="c007R05" type="column" n="R05">縮<hi rend="bracketed">ちゞむ</hi>るものにあらず天理の當然を守らず己<hi rend="bracketed">おの</hi>が身勝</ab>
+<ab xml:id="c007R06" type="column" n="R06">手の心づかひをすれば天の憎<hi rend="bracketed">にく</hi><unclear>む所に</unclear>て寿命を</ab>
+<ab xml:id="c007R07" type="column" n="R07">ちゞめ短命<hi rend="bracketed">たんめい</hi>なる事氷<hi rend="bracketed">こほり</hi>を<unclear>みるがご</unclear>とし恐<hi rend="bracketed">おそ</hi>るべし</ab>
+<ab xml:id="c007R08" type="column" n="R08"><unclear>慎</unclear>しむべし</ab>
 <ab xml:id="c007R09" type="column" n="R09">身<hi rend="bracketed">み</hi>の養生<hi rend="bracketed">やうじやう</hi></ab>
-<ab xml:id="c007R10" type="column" n="R10">身の養生は根気<hi rend="bracketed">こんき</hi>八ぶんを以て事をよくするべし根</ab>
-<ab xml:id="c007L01" type="column" n="L01">気八ぶんといふは譬<hi rend="bracketed">たとへ</hi>ていはゞ一身の根気力量<hi rend="bracketed">こんきりきりやう</hi>の八分を</ab>
-<ab xml:id="c007L02" type="column" n="L02">用<hi rend="bracketed">もち</hi>ひて十分の根気力量を用ひざるなりたとへば重<hi rend="bracketed">おも</hi>き拾</ab>
-<ab xml:id="c007L03" type="column" n="L03">貫目を持<hi rend="bracketed">もつ</hi>ほどの力あらば八貫目を持ち拾五貫目より</ab>
+<ab xml:id="c007R10" type="column" n="R10">身の養生には根気<hi rend="bracketed">こんき</hi>八分といふ事をよく<unclear>守</unclear>るべし根</ab>
+<ab xml:id="c007L01" type="column" n="L01">気<hi rend="bracketed">き</hi>八分<hi rend="bracketed">はちぶ</hi>といふは譬<hi rend="bracketed">たとへ</hi>ていはゞ<unclear>一身</unclear>の根気力量<hi rend="bracketed">こんきりきりやう</hi>の八分を</ab>
+<ab xml:id="c007L02" type="column" n="L02">用<hi rend="bracketed">もち</hi>ひて十分の根気力量を用ひざるなりたとへば重<hi rend="bracketed">おも</hi>さ拾</ab>
+<ab xml:id="c007L03" type="column" n="L03">貫目を持<hi rend="bracketed">もつ</hi>ほどの力あらば八貫目を持ち拾五貫目<unclear>もつ</unclear></ab>
 <ab xml:id="c007L04" type="column" n="L04">程<hi rend="bracketed">ほど</hi>の力あらば拾弐貫目を持ち弐拾貫目持ものは</ab>
-<ab xml:id="c007L05" type="column" n="L05">拾六貫目のごとく路<hi rend="bracketed">みち</hi>を歩<hi rend="bracketed">あゆむ</hi>こと一日に十里歩行者<hi rend="bracketed">あるくもの</hi></ab>
-<ab xml:id="c007L06" type="column" n="L06">なら八里にて泊<hi rend="bracketed">とま</hi>り十五里行<hi rend="bracketed">ゆく</hi>ものは十二里弐十里乃</ab>
-<ab xml:id="c007L07" type="column" n="L07">ものは十六里にて此類<hi rend="bracketed">このるい</hi>万事根気力量を十分に盡<hi rend="bracketed">つく</hi></ab>
-<ab xml:id="c007L08" type="column" n="L08">さず天理につき無気<hi rend="bracketed">むき</hi>に勞<hi rend="bracketed">はたら</hi>きて寿命<hi rend="bracketed">じゆめう</hi>の毒<hi rend="bracketed">どく</hi>なりさら</ab>
-<ab xml:id="c007L09" type="column" n="L09">なれども體<hi rend="bracketed">からだ</hi>をつかふのを毒のやうにおもふは心得<hi rend="bracketed">こゝろえ</hi>ちがひなり逸<hi rend="bracketed">いつ</hi></ab>
-<ab xml:id="c007L10" type="column" n="L10">居<hi rend="bracketed">きよ</hi>して身躰<hi rend="bracketed">しんたい</hi>を使<hi rend="bracketed">つか</hi>はぬも亦<hi rend="bracketed">また</hi>寿命の毒なり働<hi rend="bracketed">はたらく</hi>にも</ab>
+<ab xml:id="c007L05" type="column" n="L05">拾六貫目のごとく<unclear>道</unclear><hi rend="bracketed">みち</hi>を歩行<hi rend="bracketed">あゆむ</hi><unclear>に</unclear>一日に十里歩行者<hi rend="bracketed">あるくもの</hi></ab>
+<ab xml:id="c007L06" type="column" n="L06"><unclear>なら</unclear>八里にて泊<hi rend="bracketed">とま</hi>り十五里行<hi rend="bracketed">ゆく</hi>ものは十二里弐十里乃</ab>
+<ab xml:id="c007L07" type="column" n="L07">ものは十六里<unclear>なり</unclear>此例<hi rend="bracketed">このれい</hi>万事根気力量を十分に盡<hi rend="bracketed">つく</hi></ab>
+<ab xml:id="c007L08" type="column" n="L08">さず無理につかへば血気<hi rend="bracketed">けつき</hi>を傷<hi rend="bracketed">そこな</hi><unclear>ふ</unclear>て寿命<hi rend="bracketed">じゆめう</hi>の毒<hi rend="bracketed">どく</hi>なりさら</ab>
+<ab xml:id="c007L09" type="column" n="L09"><unclear>ばとて</unclear>體<hi rend="bracketed">からだ</hi>をつかふのを毒のやうにおもふは心得<hi rend="bracketed">こゝろえ</hi>ちがひなり逸<hi rend="bracketed">いつ</hi></ab>
+<ab xml:id="c007L10" type="column" n="L10">居<hi rend="bracketed">きよ</hi>して身躰<hi rend="bracketed">しんたい</hi>を使<hi rend="bracketed">つか</hi>は<unclear>ず</unclear>亦<hi rend="bracketed">また</hi>寿命の毒なり譬<hi rend="bracketed">たとへ</hi><unclear>ば</unclear></ab>
 <pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/7"/>
-<ab xml:id="c008R01" type="column" n="R01">家<hi rend="bracketed">いへ</hi>屋敷<hi rend="bracketed">やしき</hi>にても人を住<hi rend="bracketed">すま</hi>せずに空家<hi rend="bracketed">あきや</hi>にておくとき人も燒<hi rend="bracketed">た</hi></ab>
-<ab xml:id="c008R02" type="column" n="R02">かず掃除<hi rend="bracketed">さうぢ</hi>もせず建具などの〆を開<hi rend="bracketed">あけ</hi>もせざれば風も</ab>
-<ab xml:id="c008R03" type="column" n="R03">通<hi rend="bracketed">とほ</hi>らず濕<hi rend="bracketed">しめ</hi>りたりてはやく腐<hi rend="bracketed">くさ</hi>りあるひは虫<hi rend="bracketed">むし</hi>などきたりて</ab>
-<ab xml:id="c008R04" type="column" n="R04">のち〳〵は修覆<hi rend="bracketed">しゆふく</hi>にも掛<hi rend="bracketed">かゝ</hi>りがかさむべし是<hi rend="bracketed">これ</hi>長生<hi rend="bracketed">ちやうせい</hi>の為<hi rend="bracketed">ため</hi>に</ab>
-<ab xml:id="c008R05" type="column" n="R05">毎朝<hi rend="bracketed">まいあさ</hi>おきて起<hi rend="bracketed">おき</hi>て衣類<hi rend="bracketed">いるい</hi>を着<hi rend="bracketed">き</hi>人と働<hi rend="bracketed">はたら</hi>くことゝて勞動<hi rend="bracketed">らうどう</hi>す</ab>
-<ab xml:id="c008R06" type="column" n="R06">るが薬なりかくのごとき考<hi rend="bracketed">かんがへ</hi>をなさず只欲<hi rend="bracketed">よく</hi>のために身<hi rend="bracketed">み</hi>に</ab>
-<ab xml:id="c008R07" type="column" n="R07">不相応<hi rend="bracketed">ふさうおう</hi>の重<hi rend="bracketed">おも</hi>き荷を持ち角力<hi rend="bracketed">すまふ</hi>をとりあるひは慰<hi rend="bracketed">なぐさみ</hi>のため<hi rend="bracketed">ため</hi></ab>
-<ab xml:id="c008R08" type="column" n="R08">勝負<hi rend="bracketed">しやうぶ</hi>の事<hi rend="bracketed">こと</hi>に物を力持<hi rend="bracketed">ちから</hi>などをするものは生命<hi rend="bracketed">しやうめい</hi>のつゞく</ab>
-<ab xml:id="c008R09" type="column" n="R09">おそれ<hi rend="bracketed">おそれ</hi>よく〳〵用心すべし又<hi rend="bracketed">また</hi>耳目<hi rend="bracketed">じもく</hi>口鼻<hi rend="bracketed">こうび</hi>身<hi rend="bracketed">しん</hi>の情<hi rend="bracketed">じやう</hi>にまかせ女色<hi rend="bracketed">ぢよしき</hi>に</ab>
-<ab xml:id="c008R10" type="column" n="R10">溺<hi rend="bracketed">おぼ</hi>れなどして天賦の寿命を保<hi rend="bracketed">たも</hi>たずして親<hi rend="bracketed">おや</hi>先祖<hi rend="bracketed">せんぞ</hi>へ<unclear>不孝</unclear></ab>
-<ab xml:id="c008L01" type="column" n="L01">ゆく〳〵不幸<hi rend="bracketed">ふかう</hi>なり能<hi rend="bracketed">よろし</hi>く慎<hi rend="bracketed">つゝし</hi>み天寿を保つ事なりと</ab>
+<ab xml:id="c008R01" type="column" n="R01">家<hi rend="bracketed">いへ</hi>屋敷<hi rend="bracketed">やしき</hi>にても人を住<hi rend="bracketed">ぢう</hi>せずに空家<hi rend="bracketed">あきや</hi>にてお<unclear>くとき</unclear><unclear>火</unclear>も焼<hi rend="bracketed">た</hi></ab>
+<ab xml:id="c008R02" type="column" n="R02">かず掃除<hi rend="bracketed">さうぢ</hi>もせず建具などの〆を<unclear>開</unclear><hi rend="bracketed">あけ</hi>もせざれば風も</ab>
+<ab xml:id="c008R03" type="column" n="R03">通<hi rend="bracketed">とほ</hi>らず濕<hi rend="bracketed">しめ</hi>り<unclear>たり</unclear>てはやく腐<hi rend="bracketed">くさ</hi>りあるひは虫<hi rend="bracketed">むし</hi>など<unclear>生じ</unclear>て</ab>
+<ab xml:id="c008R04" type="column" n="R04">のちには修覆<hi rend="bracketed">しゆふく</hi>にて掛<hi rend="bracketed">かゝ</hi>りがかさむべし是<hi rend="bracketed">これ</hi>長生<hi rend="bracketed">ちやうせい</hi>の為<hi rend="bracketed">ため</hi>には</ab>
+<ab xml:id="c008R05" type="column" n="R05">毎朝<hi rend="bracketed">まいあさ</hi>はやく起<hi rend="bracketed">おき</hi>て衣類<hi rend="bracketed">いるい</hi>着<hi rend="bracketed">き</hi><unclear>る</unclear>と<unclear>働</unclear><hi rend="bracketed"><unclear>わざ</unclear></hi>く<unclear>やうに</unclear>勞動<hi rend="bracketed">らうどう</hi>す</ab>
+<ab xml:id="c008R06" type="column" n="R06">るが薬なりかくのごとき考<hi rend="bracketed">かんがへ</hi>をなく色欲<hi rend="bracketed"><unclear>しきよく</unclear></hi>のために<unclear>別</unclear><hi rend="bracketed"><unclear>べつ</unclear></hi>に</ab>
+<ab xml:id="c008R07" type="column" n="R07">不相応<hi rend="bracketed">ふさうおう</hi>の重<hi rend="bracketed">おも</hi>荷を持ち角力<hi rend="bracketed">すまふ</hi>を取<hi rend="bracketed">と</hi>りあるひは慰<hi rend="bracketed">なぐさみ</hi>の為<hi rend="bracketed">ため</hi></ab>
+<ab xml:id="c008R08" type="column" n="R08">格別<hi rend="bracketed">かくべつ</hi>の重<hi rend="bracketed">おも</hi>き物を力<hi rend="bracketed">ちから</hi>持などをするものは生命<hi rend="bracketed">しやうめい</hi>の<unclear>ちゞむ</unclear></ab>
+<ab xml:id="c008R09" type="column" n="R09">おそ<unclear>れある</unclear>べし<unclear>殊</unclear><hi rend="bracketed"><unclear>こと</unclear></hi>に耳目<hi rend="bracketed">じもく</hi>口鼻<hi rend="bracketed">こうび</hi><unclear>欲</unclear><hi rend="bracketed">よく</hi>の情<hi rend="bracketed">じやう</hi>に<unclear>ふけ</unclear>女色<hi rend="bracketed">ぢよしよく</hi>に</ab>
+<ab xml:id="c008R10" type="column" n="R10">淫<hi rend="bracketed">ふけ</hi>りなどして天賦の寿命を保<hi rend="bracketed">たもた</hi>ざるは親<hi rend="bracketed">おや</hi>先祖<hi rend="bracketed">せんぞ</hi>へ<unclear>大</unclear><hi rend="bracketed"><unclear>おほき</unclear></hi></ab>
+<ab xml:id="c008L01" type="column" n="L01">なる不孝<hi rend="bracketed">ふかう</hi>なり能<hi rend="bracketed">よく</hi>く慎<hi rend="bracketed">つゝし</hi>み天寿を保つ事な<unclear>るべし</unclear></ab>
 <ab xml:id="c008L02" type="column" n="L02">食<hi rend="bracketed">しよく</hi>養生<hi rend="bracketed">やうじやう</hi></ab>
-<ab xml:id="c008L03" type="column" n="L03">食物は腹<hi rend="bracketed">はら</hi>八ぶんといふ事尤<hi rend="bracketed">もつとも</hi>なりされども腹八ぶんとよく</ab>
-<ab xml:id="c008L04" type="column" n="L04">守り天賦の寿を保<hi rend="bracketed">たも</hi>つ人すくなし人々生<hi rend="bracketed">うまれ</hi>付お強<hi rend="bracketed">つよ</hi>きものあり</ab>
-<ab xml:id="c008L05" type="column" n="L05">弱<hi rend="bracketed">よわ</hi>きものあり是は實に人力<hi rend="bracketed">じんりよく</hi>の及<hi rend="bracketed">およ</hi>ばぬ所なれども其人相<hi rend="bracketed">そのひとさう</hi></ab>
-<ab xml:id="c008L06" type="column" n="L06">応の食養生せば皆人の天寿を保つべし食物は</ab>
-<ab xml:id="c008L07" type="column" n="L07">命<hi rend="bracketed">いのち</hi>をつなぐ常のものなれども用<hi rend="bracketed">もち</hi>ひやう尤<hi rend="bracketed">もつとも</hi>よく〳〵心得<hi rend="bracketed">こゝろえ</hi>あるべきを</ab>
-<ab xml:id="c008L08" type="column" n="L08">命をつなぐの五穀<hi rend="bracketed">ごこく</hi>なれども過<hi rend="bracketed">すぐ</hi>るは却<hi rend="bracketed">かへつ</hi>て毒となるたとへ人に</ab>
-<ab xml:id="c008L09" type="column" n="L09">田畑<hi rend="bracketed">でんばた</hi>もこやし過<hi rend="bracketed">すぎ</hi>ればかるゝがごとしいはんや慰<hi rend="bracketed">なぐさめ</hi>のために</ab>
+<ab xml:id="c008L03" type="column" n="L03">食物は腹<hi rend="bracketed">はら</hi>八分<hi rend="bracketed">はちぶ</hi>といふ事尤<hi rend="bracketed">もつと</hi>もなりされども腹八分とよく</ab>
+<ab xml:id="c008L04" type="column" n="L04">守り天賦の寿を保<hi rend="bracketed">たも</hi>つ人すくなし人<unclear>々</unclear>生<hi rend="bracketed">うま</hi>れ付<unclear>より</unclear>強<hi rend="bracketed">つよ</hi>きあり</ab>
+<ab xml:id="c008L05" type="column" n="L05">弱<hi rend="bracketed">よわ</hi>きあり<unclear>はこれ</unclear>に人力<hi rend="bracketed">じんりよく</hi>の及<hi rend="bracketed">およ</hi>ばぬ所なれども其人相<hi rend="bracketed">そのひとさう</hi></ab>
+<ab xml:id="c008L06" type="column" n="L06">応の食養生せば<unclear>其</unclear>人の天寿を保つべし食物は</ab>
+<ab xml:id="c008L07" type="column" n="L07">命<hi rend="bracketed">いのち</hi>をつなぐ<unclear>第一</unclear>なれども用<hi rend="bracketed">もち</hi>ひやう大<hi rend="bracketed">おほひ</hi>に心得<hi rend="bracketed">こゝろえ</hi>あるべき</ab>
+<ab xml:id="c008L08" type="column" n="L08">命をつなぐ<unclear>は</unclear>五穀<hi rend="bracketed">ごこく</hi>なれども過<hi rend="bracketed">すぐ</hi>れば却<hi rend="bracketed">かへつ</hi>て毒となるたとへば</ab>
+<ab xml:id="c008L09" type="column" n="L09">田畑<hi rend="bracketed">でん<unclear>は</unclear>た</hi>もこやし過<hi rend="bracketed">すぐ</hi>ればかるゝがごとしいはんや慰<hi rend="bracketed">なぐさめ</hi>のために</ab>
 <ab xml:id="c008L10" type="column" n="L10">美<hi rend="bracketed">び</hi>食をこのみて大食大酒などして命を損<hi rend="bracketed">そん</hi>ずるは勿論<hi rend="bracketed">もちろん</hi></ab>
 <pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/8"/>
-<ab xml:id="c009R01" type="column" n="R01">なき事なり美振舞<hi rend="bracketed">びふるまひ</hi>などの馳<hi rend="bracketed">ち</hi>走<hi rend="bracketed">そう</hi>にても過食<hi rend="bracketed">くわしよく</hi>過酒などは</ab>
-<ab xml:id="c009R02" type="column" n="R02">すまじき事なりふかく心に慎<hi rend="bracketed">つゝ</hi>むべし食物の養生よくし</ab>
+<ab xml:id="c009R01" type="column" n="R01"><unclear>な</unclear>きことなり<unclear>美</unclear>振舞<hi rend="bracketed"><unclear>び</unclear>ふるまひ</hi>などの品<hi rend="bracketed">しな</hi>にても過食<hi rend="bracketed">くわしよく</hi>過酒などは</ab>
+<ab xml:id="c009R02" type="column" n="R02">すまじき事なりふかく心に慎<hi rend="bracketed">つゝし</hi>むべし食物の養生よくし</ab>
 <ab xml:id="c009R03" type="column" n="R03">天賦の寿命を延<hi rend="bracketed">のば</hi>し長寿の仕やうあり天賦の寿命</ab>
-<ab xml:id="c009R04" type="column" n="R04">に強弱<hi rend="bracketed">きやうじやく</hi>長短<hi rend="bracketed">ちやうたん</hi>ありて天よりお飯<hi rend="bracketed">はん</hi>の御配然<hi rend="bracketed">おあてがひ</hi>ありたとへば</ab>
-<ab xml:id="c009R05" type="column" n="R05">御<hi rend="bracketed">お</hi>上<hi rend="bracketed">かみ</hi>より貰<hi rend="bracketed">もら</hi>ふ人生<hi rend="bracketed">いつ</hi>一生のことをも役<hi rend="bracketed">やく</hi>の高下<hi rend="bracketed">かうげ</hi>により給<hi rend="bracketed">きう</hi>切<hi rend="bracketed">きり</hi>に</ab>
-<ab xml:id="c009R06" type="column" n="R06">大小あるがごとく幼稚<hi rend="bracketed">ようち</hi>にて育<hi rend="bracketed">そだ</hi>ちかぬものあり百歳<hi rend="bracketed">さい</hi>より長<hi rend="bracketed">なが</hi></ab>
-<ab xml:id="c009R07" type="column" n="R07">生<hi rend="bracketed">いき</hi>する人もあり是を平均<hi rend="bracketed">へいきん</hi>して凡<hi rend="bracketed">およそ</hi>人一代を五十歳として</ab>
-<ab xml:id="c009R08" type="column" n="R08">食物を通例<hi rend="bracketed">つうれい</hi>のごとく此の人平均<hi rend="bracketed">へいきん</hi>して一日ニ四合づゝ</ab>
-<ab xml:id="c009R09" type="column" n="R09">くらふなり是を天禄として一年に壱石四斗四合となすれ</ab>
-<ab xml:id="c009R10" type="column" n="R10">ば五十年にて七十弐石を是を日に大食すれば</ab>
-<ab xml:id="c009L01" type="column" n="L01">天禄を喰<hi rend="bracketed">くひ</hi>縮<hi rend="bracketed">ちゞ</hi>めるゆへ天寿を減<hi rend="bracketed">げん</hi>じ短命<hi rend="bracketed">たんめい</hi>になる</ab>
+<ab xml:id="c009R04" type="column" n="R04">に強弱<hi rend="bracketed">きやうじやく</hi>長短<hi rend="bracketed">ちやうたん</hi>ありて天より<unclear>お飯</unclear><hi rend="bracketed"><unclear>きうりやう</unclear></hi>の御<unclear>宛行</unclear><hi rend="bracketed">おあてがひ</hi>ありたとへば</ab>
+<ab xml:id="c009R05" type="column" n="R05">御上<hi rend="bracketed">おかみ</hi>より<unclear>俸</unclear><hi rend="bracketed"><unclear>ほう</unclear></hi><unclear>禄</unclear><hi rend="bracketed"><unclear>ろく</unclear></hi><unclear>を下されて</unclear>も役<hi rend="bracketed">やく</hi>の高下<hi rend="bracketed">かうげ</hi>により知行<hi rend="bracketed">ちぎやう</hi>に</ab>
+<ab xml:id="c009R06" type="column" n="R06">大小あるごとく幼稚<hi rend="bracketed">ようち</hi>にて育<hi rend="bracketed">そだ</hi>たぬものあり百歳<hi rend="bracketed">さい</hi>より長<hi rend="bracketed">なが</hi></ab>
+<ab xml:id="c009R07" type="column" n="R07">生<hi rend="bracketed">いき</hi><unclear>の</unclear>人もあり是を平均<hi rend="bracketed">へいきん</hi>して凡<hi rend="bracketed">およそ</hi>人<hi rend="bracketed">ひと</hi>一代を五十歳として</ab>
+<ab xml:id="c009R08" type="column" n="R08">食物を通例<hi rend="bracketed">つうれい</hi>のと<unclear>しき</unclear>の人平均<hi rend="bracketed">へいきん</hi>して凡日に四合づゝ</ab>
+<ab xml:id="c009R09" type="column" n="R09">くらふなり是を天禄として一年に壱石四斗四合となる</ab>
+<ab xml:id="c009R10" type="column" n="R10">なり五十年には七十弐石<unclear>也</unclear>是を日に大食すれば</ab>
+<ab xml:id="c009L01" type="column" n="L01">天禄を喰<hi rend="bracketed">くひ</hi>縮<hi rend="bracketed">ちゞ</hi>めるゆへ天寿を<unclear>減</unclear><hi rend="bracketed"><unclear>へら</unclear></hi>し短命<hi rend="bracketed">たんめい</hi>丨となる</ab>
 <ab xml:id="c009L02" type="column" n="L02">亦<hi rend="bracketed">また</hi>小食<hi rend="bracketed">しやうしよく</hi>して喰延<hi rend="bracketed">の</hi>ばせば天寿を延し長寿となる</ab>
-<ab xml:id="c009L03" type="column" n="L03">尤女<hi rend="bracketed">め</hi>の子算<hi rend="bracketed">こざん</hi>にてすこしも疑<hi rend="bracketed">うたが</hi>ひ有てあれども</ab>
+<ab xml:id="c009L03" type="column" n="L03">是を女<hi rend="bracketed">め</hi>の子<hi rend="bracketed">こ</hi>算<hi rend="bracketed">ざん</hi>にてすこしも疑<hi rend="bracketed">うたが</hi><unclear>ひ無き事な</unclear>れども</ab>
 <ab xml:id="c009L04" type="column" n="L04">日に三度<hi rend="bracketed">ど</hi>の定食の外<hi rend="bracketed">ほか</hi>に間<hi rend="bracketed">あひ</hi>の食を過<hi rend="bracketed">すご</hi>し大酒など</ab>
-<ab xml:id="c009L05" type="column" n="L05">を慎<hi rend="bracketed">つゝし</hi>まざれば心の養生身の養生行ふといへども女の子算</ab>
-<ab xml:id="c009L06" type="column" n="L06">月に<unclear>い</unclear>ふ間違<hi rend="bracketed">まちが</hi>ひに屬し能<hi rend="bracketed">よろし</hi>く守り慎しむべし天</ab>
+<ab xml:id="c009L05" type="column" n="L05">を慎<hi rend="bracketed">つゝし</hi>まず<unclear>心</unclear>の養生身の養生<unclear>何</unclear><unclear>すれば</unclear>女の子算</ab>
+<ab xml:id="c009L06" type="column" n="L06"><unclear>用大きく</unclear>間違<hi rend="bracketed">まちが</hi><unclear>ふべ</unclear>し能<hi rend="bracketed"><unclear>よろ</unclear>く</hi>く<unclear>守り慎</unclear>しむべし天</ab>
 <ab xml:id="c009L07" type="column" n="L07">禄を喰<hi rend="bracketed">くひ</hi>延し長寿の女の子算左のごとし</ab>
-<ab xml:id="c009L08" type="column" n="L08"><unclear>某</unclear>人が一日の飯米<hi rend="bracketed">はんまい</hi>四合づゝしては</ab>
-<ab xml:id="c009L09" type="column" n="L09">五十年の天禄高七十弐石を</ab>
-<ab xml:id="c009L10" type="column" n="L10">三合<hi rend="bracketed">がう</hi>すこしづゝにすれば　六十七年余を得<hi rend="bracketed">うる</hi></ab>
+<ab xml:id="c009L08" type="column" n="L08"><unclear>壱</unclear>人<unclear>分</unclear>一日の飯米<hi rend="bracketed">はんまい</hi>四合づゝしては</ab>
+<ab xml:id="c009L09" type="column" n="L09">五十年の天禄高七十弐石<unclear>也</unclear></ab>
+<ab xml:id="c009L10" type="column" n="L10">三合<unclear>半</unclear><hi rend="bracketed"><unclear>かうはん</unclear></hi>づゝにすれば　五十七年余を得<hi rend="bracketed"><unclear>うる</unclear></hi></ab>
 <pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/9"/>
-<ab xml:id="c010R01" type="column" n="R01">三合づゝにすれば　六十六才余を保</ab>
-<ab xml:id="c010R02" type="column" n="R02">弐合半づゝにすれば　八十才を保</ab>
-<ab xml:id="c010R03" type="column" n="R03">弐合づゝにすれば　百歳を保</ab>
-<ab xml:id="c010R04" type="column" n="R04">飯<hi rend="bracketed">めし</hi>より身を養ふ結構<hi rend="bracketed">けつこう</hi>なる物なきなり食<hi rend="bracketed">くひ</hi>過<hi rend="bracketed">すご</hi>せば脾胃<hi rend="bracketed">ひゐ</hi>を</ab>
-<ab xml:id="c010R05" type="column" n="R05">破<hi rend="bracketed">やぶ</hi>り元気<hi rend="bracketed">げんき</hi>を損<hi rend="bracketed">そん</hi>ず他<hi rend="bracketed">ほか</hi>の食過<hi rend="bracketed">くひすごし</hi>するより害<hi rend="bracketed">がい</hi>もまして強<hi rend="bracketed">つよ</hi>し</ab>
-<ab xml:id="c010R06" type="column" n="R06">常に宜<hi rend="bracketed">よろ</hi>しきほどの分量<hi rend="bracketed">ぶんりやう</hi>をさだめて並ひ喰<hi rend="bracketed">ぐひ</hi>する事</ab>
-<ab xml:id="c010R07" type="column" n="R07">なり又食をひと入過<hi rend="bracketed">すご</hi>さぬはよいなどして痩<hi rend="bracketed">やせ</hi>我慢<hi rend="bracketed">がまん</hi>するは</ab>
-<ab xml:id="c010R08" type="column" n="R08">養生を志す人のいふ事なり腹八ぶんなどをわきまへずに</ab>
-<ab xml:id="c010R09" type="column" n="R09">気<hi rend="bracketed">き</hi>力<hi rend="bracketed">りよく</hi>弱<hi rend="bracketed">よわ</hi>く達者<hi rend="bracketed">たつしや</hi>にならぬ却<hi rend="bracketed">かへ</hi>つて悪<hi rend="bracketed">あし</hi>き事もありと</ab>
-<ab xml:id="c010R10" type="column" n="R10">気<hi rend="bracketed">き</hi>をつけて心得べし又野菜<hi rend="bracketed">やさい</hi>魚肉<hi rend="bracketed">ぎよにく</hi>ともに飯の割合<hi rend="bracketed">わりあひ</hi>にて</ab>
-<ab xml:id="c010L01" type="column" n="L01">なすべし飯の割合より過<hi rend="bracketed">すぐ</hi>るは多く害<hi rend="bracketed">がい</hi>なり</ab>
-<ab xml:id="c010L02" type="column" n="L02">何にても好<hi rend="bracketed">すき</hi>なるものは毒にならぬといひ傳<hi rend="bracketed">つた</hi>へし事あり</ab>
-<ab xml:id="c010L03" type="column" n="L03">尤も一理<hi rend="bracketed">いちり</hi>ある事なれども五味<hi rend="bracketed">ごみ</hi>偏勝<hi rend="bracketed">へんしやう</hi>といふ事ありて</ab>
-<ab xml:id="c010L04" type="column" n="L04">一味を多<hi rend="bracketed">おほ</hi>く喰<hi rend="bracketed">くひ</hi>過せば害あり甘<hi rend="bracketed">あま</hi>きもの多ければ腹<hi rend="bracketed">はら</hi></ab>
-<ab xml:id="c010L05" type="column" n="L05">張りてこむ辛<hi rend="bracketed">から</hi>きもの過すれば気<hi rend="bracketed">き</hi>上り氣色悪<hi rend="bracketed">あ</hi>しくなりて</ab>
-<ab xml:id="c010L06" type="column" n="L06">眼<hi rend="bracketed">め</hi>にもあしく鹹<hi rend="bracketed">しほから</hi>きもの過れば血<hi rend="bracketed">ち</hi>をうごかし咽<hi rend="bracketed">のど</hi>かわく</ab>
-<ab xml:id="c010L07" type="column" n="L07">冷水を多<hi rend="bracketed">おほ</hi>く呑<hi rend="bracketed">のめ</hi>ば濕<hi rend="bracketed">しつ</hi>を生じ脾胃<hi rend="bracketed">ひゐ</hi>をやぶる苦<hi rend="bracketed">にが</hi>きもの</ab>
-<ab xml:id="c010L08" type="column" n="L08">多<hi rend="bracketed">おほ</hi>すぎれば脾胃の生気<hi rend="bracketed">せいき</hi>を損<hi rend="bracketed">そん</hi>ず酸<hi rend="bracketed">す</hi>き物多すぎれば</ab>
-<ab xml:id="c010L09" type="column" n="L09">気滞<hi rend="bracketed">とゞこほ</hi>る五味を等分<hi rend="bracketed">ひとしく</hi>よくして喰<hi rend="bracketed">く</hi>へば病<hi rend="bracketed">やまひ</hi>も生ぜず惣菜<hi rend="bracketed">そうざい</hi></ab>
-<ab xml:id="c010L10" type="column" n="L10">常用<hi rend="bracketed">じやうよう</hi>も同じ物をつゞけて食すれば滞<hi rend="bracketed">とゞこほ</hi>り害あり酒も</ab>
+<ab xml:id="c010R01" type="column" n="R01">三合づゝとすれば　六十六才余を保</ab>
+<ab xml:id="c010R02" type="column" n="R02">弐合半づゝとすれば　八十才を保</ab>
+<ab xml:id="c010R03" type="column" n="R03">弐合づゝとすれば　百歳を保</ab>
+<ab xml:id="c010R04" type="column" n="R04">飯<hi rend="bracketed"><unclear>はん</unclear></hi>より身を養ふ結構<hi rend="bracketed">けつこう</hi>なる物な<unclear>なき</unclear>食<hi rend="bracketed">くひ</hi>過<hi rend="bracketed">すご</hi>せば脾<hi rend="bracketed">ひ</hi>胃<hi rend="bracketed">い</hi>を</ab>
+<ab xml:id="c010R05" type="column" n="R05">破<hi rend="bracketed">やぶ</hi>り元気<hi rend="bracketed">げんき</hi>を損<hi rend="bracketed">そん</hi>ず他<hi rend="bracketed">ほか</hi>の食過<hi rend="bracketed">くひすごし</hi>るより害<hi rend="bracketed">がい</hi>も<unclear>もつとも</unclear>強<hi rend="bracketed">つよ</hi>し</ab>
+<ab xml:id="c010R06" type="column" n="R06">常に宜<hi rend="bracketed">よろ</hi>しきほどの分量<hi rend="bracketed">ぶんりやう</hi>をさだめて<unclear>並むし</unclear>喰<hi rend="bracketed">ぐひ</hi>する事</ab>
+<ab xml:id="c010R07" type="column" n="R07">なり又食をひと入過<hi rend="bracketed">すご</hi>せば害ひ<unclear>とて</unclear>よい<unclear>して</unclear>痩<hi rend="bracketed">やせ</hi>我慢<hi rend="bracketed">がまん</hi><unclear>といふ</unclear></ab>
+<ab xml:id="c010R08" type="column" n="R08">養生を志す人のいふ事なり腹八ぶ<unclear>ほと</unclear>ん<unclear>をせば</unclear></ab>
+<ab xml:id="c010R09" type="column" n="R09">気<hi rend="bracketed">き</hi>よく腹<hi rend="bracketed"><unclear>はら</unclear></hi><unclear>へりて</unclear>達<hi rend="bracketed">たつ</hi>者<hi rend="bracketed">しや</hi>なり却<hi rend="bracketed"><unclear>かへ</unclear></hi>て悪<hi rend="bracketed">あし</hi><unclear>しきはまだ早いと</unclear></ab>
+<ab xml:id="c010R10" type="column" n="R10">氣<hi rend="bracketed">き</hi>をつけ<unclear>心得べ</unclear>し野<hi rend="bracketed">や</hi>菜<hi rend="bracketed">さい</hi>魚肉<hi rend="bracketed">ぎよにく</hi>ともに飯の釣合<hi rend="bracketed">つりあひ</hi><unclear>よく</unclear></ab>
+<ab xml:id="c010L01" type="column" n="L01">なすべし飯のつり合より過<hi rend="bracketed">すぐ</hi>るは多く害<hi rend="bracketed">がい</hi>あり</ab>
+<ab xml:id="c010L02" type="column" n="L02">何にても好<hi rend="bracketed">すき</hi>なるもの<unclear>ゝ毒にならぬ</unclear>といひ傳<hi rend="bracketed">つた</hi>へし事あり</ab>
+<ab xml:id="c010L03" type="column" n="L03"><unclear>尤</unclear>も一理<hi rend="bracketed">いちり</hi>ある事なれども五味<hi rend="bracketed">ごみ</hi>偏勝<hi rend="bracketed">へんしよう</hi>といふ事ありて</ab>
+<ab xml:id="c010L04" type="column" n="L04">一味を多<hi rend="bracketed">おほ</hi>く喰<hi rend="bracketed">くひ</hi>過せば害あり甘<hi rend="bracketed">あま</hi>きもの多くすれば腹<hi rend="bracketed">はら</hi></ab>
+<ab xml:id="c010L05" type="column" n="L05">張りて<unclear>こむ</unclear>辛<hi rend="bracketed">から</hi>きもの<unclear>過</unclear>すれば気<hi rend="bracketed">き</hi>上<hi rend="bracketed">のぼ</hi>り風を引き瘡<hi rend="bracketed">くさ</hi>を生<hi rend="bracketed">しやう</hi>じ</ab>
+<ab xml:id="c010L06" type="column" n="L06">眼<hi rend="bracketed">め</hi>にもあしく鹹<hi rend="bracketed">しほから</hi>きものゝ過ぎれば血<hi rend="bracketed">ち</hi>をうごかし咽<hi rend="bracketed">のど</hi>かはく</ab>
+<ab xml:id="c010L07" type="column" n="L07"><unclear>冷</unclear>水を多<hi rend="bracketed">おほ</hi>く呑<hi rend="bracketed">のめ</hi>ば湿<hi rend="bracketed">しつ</hi>を生じ脾<hi rend="bracketed">ひ</hi>胃<hi rend="bracketed">い</hi>をやぶる苦<hi rend="bracketed">にが</hi>きもの</ab>
+<ab xml:id="c010L08" type="column" n="L08">多<hi rend="bracketed">おほ</hi>すぎれば脾胃の生気<hi rend="bracketed">しやうき</hi>を損<hi rend="bracketed">そん</hi>ず酸<hi rend="bracketed">す</hi>き物多<unclear>すぎ</unclear>れば</ab>
+<ab xml:id="c010L09" type="column" n="L09"><unclear>気滞</unclear><hi rend="bracketed"><unclear>とゞこほ</unclear></hi>る五味を等分<hi rend="bracketed"><unclear>ひとしく</unclear></hi>くして喰<hi rend="bracketed">く</hi>へば病<hi rend="bracketed">やまひ</hi>も生せず<unclear>惣</unclear>菜<hi rend="bracketed"><unclear>そうざい</unclear></hi></ab>
+<ab xml:id="c010L10" type="column" n="L10">猪肉<hi rend="bracketed">ちよにく</hi>も同じ物をつゞけて食すれば滞<hi rend="bracketed">とゞこほ</hi>り害あり酒も</ab>
 <pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/10"/>
-<ab xml:id="c011R01" type="column" n="R01">酒宴<hi rend="bracketed">しゆえん</hi>などの馳走<hi rend="bracketed">ちそう</hi>にても飲<hi rend="bracketed">の</hi>むほどの人ならば七八合斗<hi rend="bracketed">がうばかり</hi></ab>
-<ab xml:id="c011R02" type="column" n="R02">いつも飲<hi rend="bracketed">のみ</hi>つくる其余<hi rend="bracketed">そのよ</hi>をのまず是程<hi rend="bracketed">これほど</hi>の人毎日<hi rend="bracketed">まいにち</hi>養生のために</ab>
-<ab xml:id="c011R03" type="column" n="R03">飲<hi rend="bracketed">のむ</hi>ならば分量<hi rend="bracketed">ぶんりやう</hi>の五分一<hi rend="bracketed">いつひとつ</hi>を用ひれば気血<hi rend="bracketed">きけつ</hi>循環<hi rend="bracketed">じゆんくわん</hi>して薬に</ab>
-<ab xml:id="c011R04" type="column" n="R04">なるべし百薬<hi rend="bracketed">ひやくやく</hi>の長<hi rend="bracketed">ちやう</hi>たる酒なれども分量を過<hi rend="bracketed">すご</hi>すときは</ab>
-<ab xml:id="c011R05" type="column" n="R05">害<hi rend="bracketed">がい</hi>となす事恐<hi rend="bracketed">おそろ</hi>し世に大酒を呑人<hi rend="bracketed">のむひと</hi>多くは多病<hi rend="bracketed">たびやう</hi>短<hi rend="bracketed">たん</hi></ab>
-<ab xml:id="c011R06" type="column" n="R06">命なりと常に申すにもなり又一向<hi rend="bracketed">いつかう</hi>に酒を呑<hi rend="bracketed">のま</hi>ざる</ab>
-<ab xml:id="c011R07" type="column" n="R07">人保<hi rend="bracketed">ほ</hi>養のために酒を用<hi rend="bracketed">もち</hi>ゆるときは美酒<hi rend="bracketed">びしゆ</hi>をすこし一</ab>
-<ab xml:id="c011R08" type="column" n="R08">勺<hi rend="bracketed">しやく</hi>か弐夕など時に用<hi rend="bracketed">もちひ</hi>行散<hi rend="bracketed">かうさん</hi>すれば薬となる事疑<hi rend="bracketed">うたが</hi>ひなし</ab>
-<ab xml:id="c011R09" type="column" n="R09">飲<hi rend="bracketed">のみ</hi>ならひて無理に飲めば酒毒となりて其害<hi rend="bracketed">そのがい</hi>おほし</ab>
+<ab xml:id="c011R01" type="column" n="R01">酒<hi rend="bracketed">しゆ</hi>宴<hi rend="bracketed">えん</hi>などの節<hi rend="bracketed">せつ</hi>平日も飲<hi rend="bracketed">の</hi>むほどの人ならば七八合斗<hi rend="bracketed"><unclear>がうばかり</unclear></hi></ab>
+<ab xml:id="c011R02" type="column" n="R02">つねに飲<hi rend="bracketed">の<unclear>み</unclear></hi><unclear>て</unclear>其余<hi rend="bracketed">そのよ</hi>をのまず<unclear>是程</unclear><hi rend="bracketed">これほど</hi>の人毎日<hi rend="bracketed">まいにち</hi>養生のために</ab>
+<ab xml:id="c011R03" type="column" n="R03">飲<hi rend="bracketed">のむ</hi>ならば分量<hi rend="bracketed">ぶんりやう</hi>の<unclear>八分</unclear>一<hi rend="bracketed"><unclear>いちぶんひとつ</unclear></hi>を用ひれば気<hi rend="bracketed">き</hi>血<hi rend="bracketed">けつ</hi>循環<hi rend="bracketed">じゆんくわん</hi>して薬に</ab>
+<ab xml:id="c011R04" type="column" n="R04">なるべし百薬<hi rend="bracketed">ひやくやく</hi>の長<hi rend="bracketed">ちやう</hi>たる酒なれども分量を過<hi rend="bracketed">すご</hi>す時は</ab>
+<ab xml:id="c011R05" type="column" n="R05">害<hi rend="bracketed">がい</hi>となす事<unclear>甚</unclear><hi rend="bracketed"><unclear>はなはだ</unclear></hi><unclear>し</unclear>大酒を呑人<hi rend="bracketed">のむひと</hi>多くは多病<hi rend="bracketed">たびやう</hi>短<hi rend="bracketed">たん</hi></ab>
+<ab xml:id="c011R06" type="column" n="R06">命なりと常にみるところなり又一向<hi rend="bracketed">いつかう</hi>に酒を呑<hi rend="bracketed">のま</hi>ざる</ab>
+<ab xml:id="c011R07" type="column" n="R07">人保<hi rend="bracketed">ほ</hi>養のために酒を用<hi rend="bracketed">もち</hi>ゆるときは美酒<hi rend="bracketed">びしゆ</hi>を<unclear>ゑりて</unclear>一</ab>
+<ab xml:id="c011R08" type="column" n="R08">勺<hi rend="bracketed">しやく</hi>か弐勺<unclear>ほ</unclear>ど時<hi rend="bracketed"><unclear>とき</unclear></hi>に用<hi rend="bracketed"><unclear>もちひ</unclear></hi><unclear>常</unclear><hi rend="bracketed"><unclear>じやう</unclear></hi>盃<hi rend="bracketed">はい</hi>すれば薬となる事疑<hi rend="bracketed">うたが</hi>ひなし</ab>
+<ab xml:id="c011R09" type="column" n="R09">飲<hi rend="bracketed">のみ</hi>ぐせをなして無理に飲めば酒毒となりてその害<hi rend="bracketed">そのがい</hi>おほし</ab>
 <ab xml:id="c011R10" type="column" n="R10">天賦の寿命をちゞむ恐<hi rend="bracketed">おそ</hi>るべし慎しむべし</ab>
-<ab xml:id="c011L01" type="column" n="L01">惣<hi rend="bracketed">そう</hi>じて病人に食すゝむるに命<hi rend="bracketed">めい</hi>は食にありといへど何にても</ab>
-<ab xml:id="c011L02" type="column" n="L02">病人<hi rend="bracketed">びやうにん</hi>の好む物は薬なりといひて喰<hi rend="bracketed">く</hi>はすべしといふ人</ab>
-<ab xml:id="c011L03" type="column" n="L03">多し是はよく斟酌<hi rend="bracketed">しんしやく</hi>のあるべき事なり病気<hi rend="bracketed">びやうき</hi>にもよるべし</ab>
+<ab xml:id="c011L01" type="column" n="L01">惣<hi rend="bracketed">そう</hi>じて病人に食すゝむ<unclear>まざれば</unclear>命<hi rend="bracketed">めい</hi>は食にありと<unclear>いへど</unclear>何にても</ab>
+<ab xml:id="c011L02" type="column" n="L02">病人<hi rend="bracketed">びやうにん</hi>の好む物は薬なるといひて喰<hi rend="bracketed">く</hi>はすべしといふ人</ab>
+<ab xml:id="c011L03" type="column" n="L03">多し<unclear>其も斟酌</unclear><hi rend="bracketed"><unclear>しんしやく</unclear></hi>のあるべき事なり病気<hi rend="bracketed">びやうき</hi>にもよるべし</ab>
 <ab xml:id="c011L04" type="column" n="L04">大体<hi rend="bracketed">たいてい</hi>の病人薬<hi rend="bracketed">くすり</hi>より食事<hi rend="bracketed">しよくじ</hi>にて治す事多し殊<hi rend="bracketed">こと</hi>に脾<hi rend="bracketed">ひ</hi></ab>
-<ab xml:id="c011L05" type="column" n="L05">胃<hi rend="bracketed">ゐ</hi>よりおこる病症<hi rend="bracketed">びやうしやう</hi>または不順<hi rend="bracketed">ふじゆん</hi>より發<hi rend="bracketed">おこ</hi>る病などは別<hi rend="bracketed">べつ</hi></ab>
-<ab xml:id="c011L06" type="column" n="L06">して食養生<hi rend="bracketed">しよくやうじやう</hi>にて治る事多<hi rend="bracketed">おほ</hi>し大概<hi rend="bracketed">たいがい</hi>の病症にはその</ab>
-<ab xml:id="c011L07" type="column" n="L07">人常<hi rend="bracketed">つね</hi>に飯<hi rend="bracketed">はん</hi>二椀<hi rend="bracketed">わん</hi>づゝ喰<hi rend="bracketed">く</hi>ふ人には食事<hi rend="bracketed">しよくじ</hi>にて二椀<hi rend="bracketed">わん</hi>あるひは</ab>
-<ab xml:id="c011L08" type="column" n="L08">こく白粥<hi rend="bracketed">しらかゆ</hi>にして若<hi rend="bracketed">もし</hi>くは一椀<hi rend="bracketed">わん</hi>づゝにすべし常<hi rend="bracketed">つね</hi>に飯<hi rend="bracketed">はん</hi>二</ab>
-<ab xml:id="c011L09" type="column" n="L09">椀<hi rend="bracketed">わん</hi>づゝ喰<hi rend="bracketed">く</hi>ふ人にかぎりて一椀<hi rend="bracketed">わん</hi>なるべく此もの人は白粥<hi rend="bracketed">しらかゆ</hi></ab>
-<ab xml:id="c011L10" type="column" n="L10">にしても一椀<hi rend="bracketed">わん</hi>づゝなすべしかくのごとくこの割合<hi rend="bracketed">わりあひ</hi>をよく〳〵凡</ab>
+<ab xml:id="c011L05" type="column" n="L05">胃<hi rend="bracketed">ゐ</hi>より出る病症<hi rend="bracketed">びやうしやう</hi><unclear>または</unclear>不順<hi rend="bracketed">ふじゆん</hi>より發<hi rend="bracketed">おこ</hi>る病な<unclear>どは</unclear>別<hi rend="bracketed">べつ</hi></ab>
+<ab xml:id="c011L06" type="column" n="L06">して食養生<hi rend="bracketed">しよくやうじやう</hi>にて治る事多<hi rend="bracketed">おほ</hi>し右様<hi rend="bracketed"><unclear>みぎやう</unclear></hi>の病症にはその</ab>
+<ab xml:id="c011L07" type="column" n="L07">人常<hi rend="bracketed">つね</hi>に飯<hi rend="bracketed">はん</hi>三椀<hi rend="bracketed">わん</hi>づゝ喰<hi rend="bracketed">く</hi>ふ人は食<hi rend="bracketed">しよく</hi>にて二椀<hi rend="bracketed">わん</hi><unclear>なりでその</unclear></ab>
+<ab xml:id="c011L08" type="column" n="L08"><unclear>もの</unclear>白粥<hi rend="bracketed">しらかゆ</hi>にして<unclear>菜</unclear>は一椀<hi rend="bracketed">わん</hi>づゝとすべし常<hi rend="bracketed">つね</hi>に飯<hi rend="bracketed">はん</hi>二</ab>
+<ab xml:id="c011L09" type="column" n="L09">椀<hi rend="bracketed">わん</hi>づゝ喰<hi rend="bracketed">く</hi>ふ人<unclear>にかぎり</unclear>て一椀<hi rend="bracketed">わん</hi>な<unclear>りでその</unclear>もの人は白粥<hi rend="bracketed">しらかゆ</hi></ab>
+<ab xml:id="c011L10" type="column" n="L10">にして半椀<hi rend="bracketed">わん</hi>づゝすべしかくのごとくこの割合<hi rend="bracketed">わりあひ</hi>をとりて九</ab>
 <pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/11"/>
-<ab xml:id="c012R01" type="column" n="R01">十日とまり少<hi rend="bracketed">すこ</hi>しづゝ小食<hi rend="bracketed">せうしよく</hi>の白<hi rend="bracketed">しら</hi>かゆにて風体<hi rend="bracketed">ふうてい</hi>よき事ありても</ab>
-<ab xml:id="c012R02" type="column" n="R02">元気<hi rend="bracketed">げんき</hi>衰<hi rend="bracketed">おとろ</hi>ふるものにあらず腹中<hi rend="bracketed">ふくちう</hi>の工合<hi rend="bracketed">くあひ</hi>よくなりて食<hi rend="bracketed">しよく</hi></ab>
-<ab xml:id="c012R03" type="column" n="R03">をすゝむやうになるその時<hi rend="bracketed">そのとき</hi>が養生<hi rend="bracketed">やうじやう</hi>の大事<hi rend="bracketed">だいじ</hi>なり今迄<hi rend="bracketed">いままで</hi></ab>
-<ab xml:id="c012R04" type="column" n="R04">何<hi rend="bracketed">なに</hi>ほど食すゝむとも急<hi rend="bracketed">きう</hi>に食物を増<hi rend="bracketed">ま</hi>さず病<hi rend="bracketed">びやう</hi>人の模様<hi rend="bracketed">もやう</hi>を</ab>
-<ab xml:id="c012R05" type="column" n="R05">考<hi rend="bracketed">かんが</hi>へて七日めなどにづゝかは白粥<hi rend="bracketed">しらかゆ</hi>一椀の四割<hi rend="bracketed">わり</hi>一ツにし徐</ab>
-<ab xml:id="c012R06" type="column" n="R06">々増<hi rend="bracketed">まし</hi>て常体<hi rend="bracketed">じやうたい</hi>の體<hi rend="bracketed">からだ</hi>となり常<hi rend="bracketed">つね</hi>の働<hi rend="bracketed">はたらき</hi>も出来<hi rend="bracketed">でき</hi>るやうになり</ab>
-<ab xml:id="c012R07" type="column" n="R07">そこを時<hi rend="bracketed">とき</hi>として定食<hi rend="bracketed">じやうしよく</hi>にきめてむさと喰をせぬがよし</ab>
-<ab xml:id="c012R08" type="column" n="R08">右此養生<hi rend="bracketed">やうじやう</hi>女<hi rend="bracketed">め</hi>の子算<hi rend="bracketed">こざん</hi>のごとく實<hi rend="bracketed">じつ</hi>に行へば長寿<hi rend="bracketed">ちやうじゆ</hi>のことわり</ab>
-<ab xml:id="c012R09" type="column" n="R09">ありとて五倫<hi rend="bracketed">ごりん</hi>の道<hi rend="bracketed">みち</hi>を守り家業<hi rend="bracketed">かぎやう</hi>繁昌<hi rend="bracketed">はんじやう</hi>子孫<hi rend="bracketed">しそん</hi>長久<hi rend="bracketed">ちやうきう</hi>の</ab>
-<ab xml:id="c012R10" type="column" n="R10">喜<hi rend="bracketed">よろこび</hi>ひを得<hi rend="bracketed">え</hi>べくをかしき道<hi rend="bracketed">みち</hi>あり人平<hi rend="bracketed">へい</hi>と申云</ab>
+<ab xml:id="c012R01" type="column" n="R01">十日と<unclear>いふ間</unclear><hi rend="bracketed"><unclear>ま</unclear></hi>をもし小食<hi rend="bracketed">せうしよく</hi>の白<hi rend="bracketed">しら</hi><unclear>白を為</unclear><hi rend="bracketed"><unclear>とき</unclear></hi>風体<hi rend="bracketed">ふうてい</hi>うすくなりて</ab>
+<ab xml:id="c012R02" type="column" n="R02">元気<hi rend="bracketed">げんき</hi>衰<hi rend="bracketed">おとろ</hi><unclear>ふ</unclear>るのみにあらず腹中<hi rend="bracketed">ふくちう</hi>の工合<hi rend="bracketed">くあひ</hi>よくなり<unclear>又色</unclear>食<hi rend="bracketed">しよく</hi></ab>
+<ab xml:id="c012R03" type="column" n="R03"><unclear>ともし申さぬ</unclear>なりと<unclear>あ</unclear>る其内<hi rend="bracketed">そのうち</hi>が養生<hi rend="bracketed">やうじやう</hi>の大事<hi rend="bracketed">だいじ</hi>なり全快<hi rend="bracketed">ぜんくわい</hi>を</ab>
+<ab xml:id="c012R04" type="column" n="R04">何<hi rend="bracketed">なに</hi>ほど食すゝむとも急<hi rend="bracketed">きう</hi>に食物を増<hi rend="bracketed">ま</hi>さず病<hi rend="bracketed">びやう</hi>人の<unclear>模様</unclear><hi rend="bracketed"><unclear>もやう</unclear></hi>と</ab>
+<ab xml:id="c012R05" type="column" n="R05">考<hi rend="bracketed">かんが</hi>へて七日めなどからづゝ<unclear>ある</unclear>白粥<hi rend="bracketed">しらかゆ</hi>一椀の四割<hi rend="bracketed">わり</hi>一ツづゝ<unclear>程</unclear></ab>
+<ab xml:id="c012R06" type="column" n="R06"><unclear>づゝ</unclear>増<hi rend="bracketed">まし</hi>て常体<hi rend="bracketed">じやうてい</hi>の體<hi rend="bracketed">からだ</hi>となり常<hi rend="bracketed">つね</hi>の働<hi rend="bracketed">はたら</hi>き出来<hi rend="bracketed">でき</hi>るやうになり</ab>
+<ab xml:id="c012R07" type="column" n="R07"><unclear>そこをもつ</unclear>と<unclear>ひかへ</unclear>して定食<hi rend="bracketed">じやうしよく</hi>ときめてむさと喰をせぬがよし</ab>
+<ab xml:id="c012R08" type="column" n="R08">右此養生<hi rend="bracketed">やうじやう</hi>女<hi rend="bracketed">め</hi>の子算<hi rend="bracketed">こざん</hi>をよく實<hi rend="bracketed"><unclear>じつ</unclear></hi>用すれば長寿<hi rend="bracketed">ちやうじゆ</hi>のことわり</ab>
+<ab xml:id="c012R09" type="column" n="R09">おのづと五倫<hi rend="bracketed">ごりん</hi>の道<hi rend="bracketed">みち</hi>をまもり家業<hi rend="bracketed">かぎやう</hi>繁昌<hi rend="bracketed">はんじやう</hi>子孫<hi rend="bracketed">しそん</hi>長久<hi rend="bracketed">ちやうきう</hi>の</ab>
+<ab xml:id="c012R10" type="column" n="R10">喜<hi rend="bracketed">よろこび</hi>ひを<unclear>寫</unclear><hi rend="bracketed"><unclear>うつし</unclear></hi><unclear>て</unclear><unclear>迎</unclear><hi rend="bracketed"><unclear>むか</unclear></hi>か<unclear>ふ人年</unclear>と<unclear>出</unclear>云</ab>
 <ab xml:id="c012L01" type="label" n="L01">附録</ab>
-<ab xml:id="c012L02" type="column" n="L02">凡世<hi rend="bracketed">よ</hi>の萬<hi rend="bracketed">よろづ</hi>千人にて家貧<hi rend="bracketed">ひんぼう</hi>しきは妻<hi rend="bracketed">さい</hi>と眷属<hi rend="bracketed">けんぞく</hi>の礼を</ab>
-<ab xml:id="c012L03" type="column" n="L03">自ら省<hi rend="bracketed">かへり</hi>みず世間<hi rend="bracketed">せけん</hi>の人々を怨みます〳〵義理<hi rend="bracketed">ぎり</hi>多くて</ab>
-<ab xml:id="c012L04" type="column" n="L04">貧<hi rend="bracketed">ひん</hi>し又富<hi rend="bracketed">とみ</hi>といへども財<hi rend="bracketed">たから</hi>を積<hi rend="bracketed">つ</hi>むべきまゝ用外<hi rend="bracketed">ようぐわい</hi>の事をして</ab>
-<ab xml:id="c012L05" type="column" n="L05">無理<hi rend="bracketed">むり</hi>多く人の恨<hi rend="bracketed">うらみ</hi>を請<hi rend="bracketed">う</hi>くる事おほかれど其人<hi rend="bracketed">そのひと</hi>常に</ab>
+<ab xml:id="c012L02" type="column" n="L02">元<unclear>來</unclear>不忠<hi rend="bracketed">ふちう</hi>なる人は家<hi rend="bracketed">いへ</hi>貧<hi rend="bracketed">まづ</hi>しくて妻<hi rend="bracketed">さい</hi>眷属<hi rend="bracketed">けんぞく</hi>の礼を</ab>
+<ab xml:id="c012L03" type="column" n="L03">自ら<unclear>斉</unclear><hi rend="bracketed">とゝの</hi>へず世間<hi rend="bracketed">せけん</hi>の人を<unclear>悦ば</unclear>ず不<hi rend="bracketed">ふ</hi>義<hi rend="bracketed">ぎ</hi>理<hi rend="bracketed">り</hi>多くなり</ab>
+<ab xml:id="c012L04" type="column" n="L04">申<hi rend="bracketed">まを</hi>し又富<hi rend="bracketed">とみ</hi>とい<unclear>ふ</unclear>へども財<hi rend="bracketed">たから</hi>を積<hi rend="bracketed">つ</hi>むべき<unclear>まゝ</unclear>用外<hi rend="bracketed">ようぐわい</hi>の事をして</ab>
+<ab xml:id="c012L05" type="column" n="L05">無理<hi rend="bracketed">むり</hi>多く人の恨<hi rend="bracketed">うらみ</hi>を請<hi rend="bracketed">う</hi>くる事おほけれど其人<hi rend="bracketed">そのひと</hi>常に</ab>
 <ab xml:id="c012L06" type="column" n="L06">家業<hi rend="bracketed">かぎやう</hi>に怠<hi rend="bracketed">おこた</hi>りなく倹約<hi rend="bracketed">けんやく</hi>をよく守<hi rend="bracketed">まも</hi>り入<hi rend="bracketed">いり</hi>を計<hi rend="bracketed">はか</hi>りて出るを</ab>
-<ab xml:id="c012L07" type="column" n="L07">節<hi rend="bracketed">せつ</hi>しすぎず世帯<hi rend="bracketed">せたい</hi>の大小に拘<hi rend="bracketed">かゝ</hi>はらず親族<hi rend="bracketed">しんぞく</hi>和合<hi rend="bracketed">わがう</hi>して</ab>
-<ab xml:id="c012L08" type="column" n="L08">家<hi rend="bracketed">いへ</hi>たかく商<hi rend="bracketed">しやう</hi>をすべしよく働<hi rend="bracketed">はたら</hi>きて金銀<hi rend="bracketed">きんぎん</hi>たくはふる</ab>
+<ab xml:id="c012L07" type="column" n="L07">節<hi rend="bracketed">せつ</hi>しさへすれば世帯<hi rend="bracketed">せたい</hi>の大小<unclear>なりとも</unclear>ら<unclear>ず</unclear>親族<hi rend="bracketed">しんぞく</hi>和合<hi rend="bracketed">わがう</hi>して</ab>
+<ab xml:id="c012L08" type="column" n="L08">家<hi rend="bracketed">いへ</hi>よく齊<hi rend="bracketed">とゝの</hi>ふべしよく仕<hi rend="bracketed">し</hi>て金銀<hi rend="bracketed">きんぎん</hi><unclear>も得ら</unclear>る</ab>
 <ab xml:id="c012L09" type="column" n="L09">仕様<hi rend="bracketed">しやう</hi>左のごとし</ab>
-<ab xml:id="c012L10" type="column" n="L10">俸禄<hi rend="bracketed">ほうろく</hi>一ヶ年に拾貫目<hi rend="bracketed">くわんめ</hi>徳分<hi rend="bracketed">とくぶん</hi>あるものなれば八貫目<hi rend="bracketed">くわんめ</hi>を</ab>
+<ab xml:id="c012L10" type="column" n="L10">譬<hi rend="bracketed">たとへ</hi>ば一年に拾貫目<hi rend="bracketed">くわんめ</hi>徳分<hi rend="bracketed">とくぶん</hi>あるもの<unclear>なれば</unclear>八貫目<hi rend="bracketed">くわんめ</hi>を</ab>
 <pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/12"/>
-<ab xml:id="c013R01" type="column" n="R01">くらせば弐貫目<hi rend="bracketed">くわんめ</hi>延<hi rend="bracketed">のび</hi>る是を<unclear>六朱</unclear><hi rend="bracketed">しゆ</hi>の利足<hi rend="bracketed">りそく</hi>にて廻すと</ab>
+<ab xml:id="c013R01" type="column" n="R01">くらせば弐貫目<hi rend="bracketed">くわんめ</hi>延<hi rend="bracketed">のび</hi>る<unclear>是</unclear>を<unclear>六朱</unclear><hi rend="bracketed">しゆ</hi>の利足<hi rend="bracketed">りそく</hi>にて<unclear>廻すと</unclear></ab>
 <ab xml:id="c013R02" type="column" n="R02">二年目　延銀<hi rend="bracketed">のびぎん</hi>　弐貫目　初年の利足<hi rend="bracketed">りそく</hi>百弐拾目</ab>
-<ab xml:id="c013R03" type="column" n="R03">合テ　四貫百弐拾目となり</ab>
+<ab xml:id="c013R03" type="column" n="R03">合テ　四貫百弐拾<unclear>匁</unclear>と<unclear>め</unclear></ab>
 <ab xml:id="c013R04" type="column" n="R04">三年目　延銀　弐貫目　利足　弐百四拾七匁弐ト</ab>
 <ab xml:id="c013R05" type="column" n="R05">合　六貫三百六拾七匁弐ト</ab>
 <ab xml:id="c013R06" type="column" n="R06">四年目　延銀　弐貫目　利足　三百八拾弐匁</ab>
@@ -220,11 +220,11 @@
 <ab xml:id="c013L09" type="column" n="L09">合　弐拾六貫三百六拾壱匁弐ト</ab>
 <ab xml:id="c013L10" type="column" n="L10">十一年目　延銀　弐貫目　利足　壱貫五百八拾壱匁六ト</ab>
 <pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/13"/>
-<ab xml:id="c014R01" type="column" n="R01">合　弐拾九貫九百四拾弐匁八分</ab>
+<ab xml:id="c014R01" type="column" n="R01">合　弐拾九貫<unclear>九</unclear>百四拾弐匁八分</ab>
 <ab xml:id="c014R02" type="column" n="R02">十二年目　延銀　弐貫目　利足　壱貫七百九拾六匁五ト</ab>
 <ab xml:id="c014R03" type="column" n="R03">合　三拾三貫七百三拾九匁三分</ab>
 <ab xml:id="c014R04" type="column" n="R04">十三年目　延銀　弐貫目　利足　弐貫弐拾四匁三分</ab>
-<ab xml:id="c014R05" type="column" n="R05">合　三拾七貫七百六拾三匁六分</ab>
+<ab xml:id="c014R05" type="column" n="R05">合　三拾七貫七百六拾<unclear>三</unclear>匁六分</ab>
 <ab xml:id="c014R06" type="column" n="R06">十四年目　延銀　弐貫目　利足　弐貫弐百六拾五匁八ト</ab>
 <ab xml:id="c014R07" type="column" n="R07">合　四拾弐貫弐拾九匁四分</ab>
 <ab xml:id="c014R08" type="column" n="R08">十五年目　延銀　弐貫目　利足　弐貫五百廿壱匁七ト</ab>
@@ -237,30 +237,30 @@
 <ab xml:id="c014L05" type="column" n="L05">合　六拾壱貫八百拾匁壱分</ab>
 <ab xml:id="c014L06" type="column" n="L06">十九年目　延銀　弐貫目　利足　三貫七百八匁六分</ab>
 <ab xml:id="c014L07" type="column" n="L07">合　六拾七貫五百拾八匁七分</ab>
-<ab xml:id="c014L08" type="column" n="L08">二十年目　延銀　弐貫目　利足　四貫五拾壱匁壱分</ab>
-<ab xml:id="c014L09" type="column" n="L09">合　七拾三貫五百六拾九匁八分</ab>
+<ab xml:id="c014L08" type="column" n="L08">二十年目　延銀　弐貫目　利足　四貫五拾壱匁<unclear>壱</unclear>分</ab>
+<ab xml:id="c014L09" type="column" n="L09">合　七拾三貫五百六拾九匁<unclear>八</unclear>分</ab>
 <ab xml:id="c014L10" type="column" n="L10">二十一年目　延銀　弐貫目　利足　四貫四百拾四匁壱分</ab>
 <pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/14"/>
-<ab xml:id="c015R01" type="column" n="R01">合　七拾九貫九百八拾三匁九分</ab>
+<ab xml:id="c015R01" type="column" n="R01">合　七拾九貫<unclear>九</unclear>百八拾<unclear>三</unclear>匁九分</ab>
 <ab xml:id="c015R02" type="column" n="R02">二十二年目　延銀　弐貫目　利足　四貫七百九拾九匁</ab>
 <ab xml:id="c015R03" type="column" n="R03">合　八拾六貫七百八拾弐匁九分</ab>
 <ab xml:id="c015R04" type="column" n="R04">二十三年目　延銀　弐貫目　利足　五貫弐百六匁九分</ab>
-<ab xml:id="c015R05" type="column" n="R05">合　九拾三貫九百拾九匁八ト</ab>
+<ab xml:id="c015R05" type="column" n="R05">合　九拾三貫<unclear>九</unclear>百拾九匁八ト</ab>
 <ab xml:id="c015R06" type="column" n="R06">二十四年目　延銀　弐貫目　利足　五貫六百三拾九匁三ト</ab>
-<ab xml:id="c015R07" type="column" n="R07">合　百壱貫五百弐拾九匁壱分</ab>
+<ab xml:id="c015R07" type="column" n="R07">合　百壱貫<unclear>三</unclear>百弐拾九匁壱分</ab>
 <ab xml:id="c015R08" type="column" n="R08">二十五年目　延銀　弐貫目　利足　六貫九拾七匁七分</ab>
 <ab xml:id="c015R09" type="column" n="R09">合　百九貫七百弐拾六匁八分</ab>
-<ab xml:id="c015R10" type="column" n="R10">二十六年目　延銀　弐貫目　利足　六貫五百八拾五匁六ト</ab>
-<ab xml:id="c015L01" type="column" n="L01">合　百拾八貫三百拾弐匁四分</ab>
-<ab xml:id="c015L02" type="column" n="L02">二十七年目　延銀　弐貫目　利足　七貫九拾六匁六分</ab>
+<ab xml:id="c015R10" type="column" n="R10">二十六年目　延銀　弐貫目　利足　六貫五百八<unclear>拾</unclear>五<unclear>匁</unclear>六ト</ab>
+<ab xml:id="c015L01" type="column" n="L01">合　百拾八貫三百拾<unclear>弐</unclear>匁四分</ab>
+<ab xml:id="c015L02" type="column" n="L02">二十七年目　延銀　弐貫目　利足　七貫九拾八匁六分</ab>
 <ab xml:id="c015L03" type="column" n="L03">合　百弐拾七貫四百九匁</ab>
-<ab xml:id="c015L04" type="column" n="L04">二十八年目　延銀　弐貫目　利足　七貫六百四拾七匁五ト</ab>
-<ab xml:id="c015L05" type="column" n="L05">合　百三拾七貫五拾六匁五分</ab>
+<ab xml:id="c015L04" type="column" n="L04">二十八年目　延銀　弐貫目　利足　七貫六百四拾<unclear>七</unclear>匁五ト</ab>
+<ab xml:id="c015L05" type="column" n="L05">合　百三拾七貫五拾<unclear>六</unclear>匁五分</ab>
 <ab xml:id="c015L06" type="column" n="L06">二十九年目　延銀　弐貫目　利足　八貫弐百弐拾三匁弐分</ab>
-<ab xml:id="c015L07" type="column" n="L07">合　百四拾七貫弐百七拾九匁七分</ab>
+<ab xml:id="c015L07" type="column" n="L07">合　百四拾七貫弐百七拾<unclear>九</unclear>匁七分</ab>
 <ab xml:id="c015L08" type="column" n="L08">三十年目　延銀　弐貫目　利足　八貫八百三拾六匁六分</ab>
-<ab xml:id="c015L09" type="column" n="L09">合　百五拾八貫百拾六匁三分</ab>
-<ab xml:id="c015L10" type="column" n="L10">三十一年目　延銀　弐貫目　利足　九貫四百八拾六匁七分</ab>
+<ab xml:id="c015L09" type="column" n="L09">合　百五拾八貫百拾<unclear>六</unclear>匁三分</ab>
+<ab xml:id="c015L10" type="column" n="L10">三十一年目　延銀　弐貫目　利足　九貫四百<unclear>八</unclear>拾六匁七分</ab>
 <pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/15"/>
 <ab xml:id="c016R01" type="column" n="R01">合　百六拾九貫六百匁</ab>
 <ab xml:id="c016R02" type="column" n="R02">三十二年目　延銀　弐貫目　利足　拾貫百七拾六匁</ab>
@@ -270,8 +270,8 @@
 <ab xml:id="c016R06" type="column" n="R06">三十四年目　延銀　弐貫目　利足　拾壱貫六百八拾匁九分</ab>
 <ab xml:id="c016R07" type="column" n="R07">合　弐百八貫三百六拾三匁四分</ab>
 <ab xml:id="c016R08" type="column" n="R08">三十五年目　延銀　弐貫目　利足　拾弐貫五百壱匁八分</ab>
-<ab xml:id="c016R09" type="column" n="R09">合　弐百弐拾弐貫八百六拾五匁弐分</ab>
-<ab xml:id="c016R10" type="column" n="R10">三十六年目　延銀　弐貫目　利足　拾三貫三百七拾弐匁九分</ab>
+<ab xml:id="c016R09" type="column" n="R09">合　弐百弐拾弐貫八百六拾<unclear>五</unclear>匁弐分</ab>
+<ab xml:id="c016R10" type="column" n="R10">三十六年目　延銀　弐貫目　利足　拾三貫三百七拾壱匁九分</ab>
 <ab xml:id="c016L01" type="column" n="L01">合　弐百三拾八貫弐百三拾七匁壱分</ab>
 <ab xml:id="c016L02" type="column" n="L02">三十七年目　延銀　弐貫目　利足　拾四貫弐百九拾四匁弐分</ab>
 <ab xml:id="c016L03" type="column" n="L03">合　弐百五拾四貫五百三拾壱匁三分</ab>
@@ -281,7 +281,7 @@
 <ab xml:id="c016L07" type="column" n="L07">合　弐百九拾貫百拾壱匁弐分</ab>
 <ab xml:id="c016L08" type="column" n="L08">四十年目　延銀　弐貫目　利足　拾七貫四百六匁六分</ab>
 <ab xml:id="c016L09" type="column" n="L09">合　三百九貫五百拾七匁八分</ab>
-<ab xml:id="c016L10" type="column" n="L10">四十一年目　延銀　弐貫目　利足　拾八貫五百七拾壱匁</ab>
+<ab xml:id="c016L10" type="column" n="L10">四十一年目　延銀　弐貫目　利足　拾八貫五百拾七匁</ab>
 <pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/16"/>
 <ab xml:id="c017R01" type="column" n="R01">合　三百三拾貫八拾八匁八分</ab>
 <ab xml:id="c017R02" type="column" n="R02">四十二年目　延銀　弐貫目　利足　拾九貫八百五匁三分</ab>
@@ -290,7 +290,7 @@
 <ab xml:id="c017R05" type="column" n="R05">合　三百七拾五貫七匁七分</ab>
 <ab xml:id="c017R06" type="column" n="R06">四十四年目　延銀　弐貫目　利足　弐拾弐貫五百目四分</ab>
 <ab xml:id="c017R07" type="column" n="R07">合　三百九拾九貫五百八匁壱分</ab>
-<ab xml:id="c017R08" type="column" n="R08">四十五年目　延銀　弐貫目　利足　弐拾三貫九百七拾五匁四分</ab>
+<ab xml:id="c017R08" type="column" n="R08">四十五年目　延銀　弐貫目　利足　弐拾三貫九百<unclear>七</unclear>拾匁四分</ab>
 <ab xml:id="c017R09" type="column" n="R09">合　四百弐拾五貫四百七拾八匁五分</ab>
 <ab xml:id="c017R10" type="column" n="R10">四十六年目　延銀　弐貫目　利足　弐拾五貫五百弐拾八匁七分</ab>
 <ab xml:id="c017L01" type="column" n="L01">合　四百五拾三貫七匁弐分</ab>
@@ -298,15 +298,15 @@
 <ab xml:id="c017L03" type="column" n="L03">合　四百八拾弐貫百八拾七匁六分</ab>
 <ab xml:id="c017L04" type="column" n="L04">四十八年目　延銀　弐貫目　利足　弐拾八貫九百三拾壱匁弐分</ab>
 <ab xml:id="c017L05" type="column" n="L05">合　五百拾三貫百拾八匁八分</ab>
-<ab xml:id="c017L06" type="column" n="L06">四十九年目　延銀　弐貫目　利足　三拾貫七百八拾七匁壱分</ab>
+<ab xml:id="c017L06" type="column" n="L06">四十九年目　延銀　弐貫目　利足　三拾貫七百八拾七匁<unclear>壱</unclear>分</ab>
 <ab xml:id="c017L07" type="column" n="L07">合　五百四拾五貫九百五匁九分</ab>
-<ab xml:id="c017L08" type="column" n="L08">五十年目　延銀　弐貫目　利足　三拾弐貫七百五拾五匁三分</ab>
+<ab xml:id="c017L08" type="column" n="L08">五十年目　延銀　弐貫目　利足　三拾弐貫七百五拾<unclear>五</unclear>匁三分</ab>
 <ab xml:id="c017L09" type="column" n="L09">合　五百八拾貫六百六拾匁弐分</ab>
 <pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/17"/>
-<ab xml:id="c018R01" type="label" n="R01">分宅元株増し様</ab>
+<ab xml:id="c018R01" type="label" n="R01">分<unclear>竈</unclear>元株増し様</ab>
 <ab xml:id="c018R02" type="column" n="R02">元株<hi rend="bracketed">もとかぶ</hi>より五年目に一<hi rend="bracketed">ひと</hi>株宛<hi rend="bracketed">づゝ</hi>四株増<hi rend="bracketed">まし</hi>二十五年に都合<hi rend="bracketed">つがう</hi></ab>
-<ab xml:id="c018R03" type="column" n="R03">五株となる初<hi rend="bracketed">はじ</hi>め元<hi rend="bracketed">もと</hi>株を松印とし次<hi rend="bracketed">つぎ</hi>を竹印梅印</ab>
-<ab xml:id="c018R04" type="column" n="R04">鶴印亀印として五年目〳〵に略<hi rend="bracketed">りやく</hi>して勘定左の通也</ab>
+<ab xml:id="c018R03" type="column" n="R03">五株となる<unclear>初</unclear><hi rend="bracketed">はじ</hi>め元<hi rend="bracketed">もと</hi>株を松印とし次<hi rend="bracketed">つぎ</hi>を竹印梅印</ab>
+<ab xml:id="c018R04" type="column" n="R04">鶴印亀印として五年目〳〵に略<hi rend="bracketed">りやく</hi>して勘定左の通り</ab>
 <ab xml:id="c018R05" type="column" n="R05">元株　松　<hi rend="bracketed">十年目</hi>弐拾六貫三百六拾壱匁弐分</ab>
 <ab xml:id="c018R06" type="column" n="R06">竹　<hi rend="bracketed">五年目</hi>拾壱貫弐百七拾四匁壱分</ab>
 <ab xml:id="c018R07" type="column" n="R07">合　三拾七貫六百三拾五匁三分</ab>
@@ -325,54 +325,54 @@
 <ab xml:id="c018L10" type="column" n="L10">鶴　<hi rend="bracketed">十年目</hi>弐拾六貫三百六拾壱匁弐分</ab>
 <pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/18"/>
 <ab xml:id="c019R01" type="column" n="R01">亀　<hi rend="bracketed">五年目</hi>拾壱貫弐百七拾四匁壱分</ab>
-<ab xml:id="c019R02" type="column" n="R02">合　弐百七拾七貫四百八拾三匁</ab>
-<ab xml:id="c019R03" type="column" n="R03">是より略<hi rend="bracketed">りやく</hi>して五株一備<hi rend="bracketed">そなへ</hi>に五年目〳〵を</ab>
-<ab xml:id="c019R04" type="column" n="R04">記　年限<hi rend="bracketed">ねんげん</hi>は元株<hi rend="bracketed">もとかぶ</hi>松印の年限にて四株の年限は推して</ab>
+<ab xml:id="c019R02" type="column" n="R02">合　弐百六拾七貫四百八拾三匁</ab>
+<ab xml:id="c019R03" type="column" n="R03">是より略<hi rend="bracketed">りやく</hi>して五株一備<hi rend="bracketed">そなへ</hi>に五年目<unclear>づゝを</unclear></ab>
+<ab xml:id="c019R04" type="column" n="R04">此年限<hi rend="bracketed">ねんげん</hi>は元株<hi rend="bracketed">もとかぶ</hi>松印の年限に<unclear>て</unclear>四株の年限は推して</ab>
 <ab xml:id="c019R05" type="column" n="R05">知るべし</ab>
 <ab xml:id="c019R06" type="column" n="R06">合　<hi rend="bracketed">三十年目</hi>四百拾四貫三百弐拾弐匁弐分</ab>
 <ab xml:id="c019R07" type="column" n="R07">合　<hi rend="bracketed">三十五年目</hi>六百拾貫八百弐拾六匁弐分</ab>
-<ab xml:id="c019R08" type="column" n="R08">合　<hi rend="bracketed">四十年目</hi>八百七拾三貫七百九拾弐匁九分</ab>
-<ab xml:id="c019R09" type="column" n="R09">合　<hi rend="bracketed">四十五年目</hi>千弐百弐拾五貫七百壱匁六分</ab>
-<ab xml:id="c019R10" type="column" n="R10">合　<hi rend="bracketed">五十年目</hi>千六百九拾六貫六百三拾五匁</ab>
-<ab xml:id="c019L01" type="column" n="L01">凡人として平常<hi rend="bracketed">つね〴〵</hi>の取入銀<hi rend="bracketed">ぎん</hi>をよく女<hi rend="bracketed">め</hi>の子<hi rend="bracketed">こ</hi>算用<hi rend="bracketed">さんよう</hi>の桁<hi rend="bracketed">けた</hi>に</ab>
-<ab xml:id="c019L02" type="column" n="L02">入おきを虚<hi rend="bracketed">むな</hi>しくすま<gap reason="illegible"/>經<hi rend="bracketed">へ</hi>る事</ab>
-<ab xml:id="c019L03" type="column" n="L03">にくはへべし中庸<hi rend="bracketed">ちうよう</hi>に<gap reason="illegible"/>て苦<hi rend="bracketed">く</hi>惱<hi rend="bracketed">なう</hi></ab>
-<ab xml:id="c019L04" type="column" n="L04">険涯<hi rend="bracketed">けんがい</hi>の中に拙<hi rend="bracketed">つたな</hi>きをもあまんじて碎<hi rend="bracketed">くだけ</hi>てしまふといふ人皆<hi rend="bracketed">ひとみな</hi></ab>
-<ab xml:id="c019L05" type="column" n="L05">予<hi rend="bracketed">われ</hi>知<hi rend="bracketed">し</hi>りぬとの中に<gap reason="illegible"/>事休<hi rend="bracketed">やす</hi>まず</ab>
-<ab xml:id="c019L06" type="column" n="L06">と養生<hi rend="bracketed">やうじやう</hi>をかゝ志<gap reason="illegible"/>天寿<hi rend="bracketed">てんじゆ</hi>を</ab>
-<ab xml:id="c019L07" type="column" n="L07">好まんや養生と勤<hi rend="bracketed">つとめ</hi>に貧苦をまぬかれ不養生<hi rend="bracketed">ふやうじやう</hi>の苦<hi rend="bracketed">く</hi></ab>
-<ab xml:id="c019L08" type="column" n="L08">横<hi rend="bracketed">くわう</hi>険涯<hi rend="bracketed">けんがい</hi>の中をさけて奢<hi rend="bracketed">おごり</hi>をつゝしみ倹約<hi rend="bracketed">けんやく</hi>を年月も</ab>
-<ab xml:id="c019L09" type="column" n="L09">かゝる事忘<hi rend="bracketed">わす</hi>れざるは何<hi rend="bracketed">なん</hi>ぞや勉<hi rend="bracketed">つとめ</hi>て心身口<hi rend="bracketed">しんしんこう</hi>三つの</ab>
+<ab xml:id="c019R08" type="column" n="R08">合　<hi rend="bracketed">四十年目</hi>八百七拾三貫七百九拾弐匁<unclear>五</unclear>分</ab>
+<ab xml:id="c019R09" type="column" n="R09">合　<hi rend="bracketed">四十五年目</hi>千<unclear>弐</unclear>百弐拾五貫七百壱匁六分</ab>
+<ab xml:id="c019R10" type="column" n="R10">合　<hi rend="bracketed">五十年目</hi>千六百<unclear>五</unclear>拾六貫六百三拾五匁</ab>
+<ab xml:id="c019L01" type="column" n="L01">凡人として平常<hi rend="bracketed">つね〴〵</hi>の用ひ様<hi rend="bracketed">やう</hi>よく女<hi rend="bracketed">め</hi>の子<hi rend="bracketed">こ</hi>算用<hi rend="bracketed">さんやう</hi>の桁<hi rend="bracketed">けた</hi><unclear>を</unclear></ab>
+<ab xml:id="c019L02" type="column" n="L02"><unclear>そろへ</unclear>を虚<hi rend="bracketed">むな</hi>しく<unclear>くらす</unclear><gap reason="illegible"/>経<hi rend="bracketed">へ</hi>る事</ab>
+<ab xml:id="c019L03" type="column" n="L03"><unclear>こころ</unclear>べし中庸<hi rend="bracketed">ちうよう</hi>に<gap reason="illegible"/>て罟<hi rend="bracketed">こ</hi>擭<hi rend="bracketed">くわく</hi></ab>
+<ab xml:id="c019L04" type="column" n="L04">陷<hi rend="bracketed">かん</hi>阱<hi rend="bracketed">せい</hi>の中に納<hi rend="bracketed">い</hi>れども<unclear>之</unclear>を辟<hi rend="bracketed">さくる</hi>事をしらず人皆<hi rend="bracketed">ひとみな</hi></ab>
+<ab xml:id="c019L05" type="column" n="L05">予<hi rend="bracketed">われ</hi>知<hi rend="bracketed">ち</hi>といふ中<gap reason="illegible"/><unclear>事</unclear>能<hi rend="bracketed">あた</hi>はず</ab>
+<ab xml:id="c019L06" type="column" n="L06">と養生<hi rend="bracketed">やうじやう</hi>を<unclear>不</unclear>志り<gap reason="illegible"/><unclear>貧窮</unclear><hi rend="bracketed">ひんきう</hi>を</ab>
+<ab xml:id="c019L07" type="column" n="L07">好まんや長生と富<hi rend="bracketed">とみ</hi>とを<unclear>好み貧窮を悪まば</unclear>不養生<hi rend="bracketed">ふやうじやう</hi>の罟<hi rend="bracketed">こ</hi></ab>
+<ab xml:id="c019L08" type="column" n="L08">擭<hi rend="bracketed">くわく</hi>陷<hi rend="bracketed">かん</hi>阱<hi rend="bracketed">せい</hi>の中をさけて奢<hi rend="bracketed">おごり</hi>をつゝしみ倹約<hi rend="bracketed">けんやく</hi>を期月も</ab>
+<ab xml:id="c019L09" type="column" n="L09">守る事能<hi rend="bracketed">あた</hi>はざるは何<hi rend="bracketed">なん</hi>ぞや勉<hi rend="bracketed">つとめ</hi>て心身口<hi rend="bracketed">しんしんこう</hi><unclear>三つ</unclear>の</ab>
 <pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/19"/>
 <ab xml:id="c020R01" type="column" n="R01">亀　<hi rend="bracketed">五年目</hi>拾壱貫弐百七拾四匁壱分</ab>
-<ab xml:id="c020R02" type="column" n="R02">合　弐百七拾七貫四百八拾三匁</ab>
-<ab xml:id="c020R03" type="column" n="R03">是より略<hi rend="bracketed">りやく</hi>して五株一備<hi rend="bracketed">そなへ</hi>に五年目〳〵を</ab>
-<ab xml:id="c020R04" type="column" n="R04">記　年限<hi rend="bracketed">ねんげん</hi>は元株<hi rend="bracketed">もとかぶ</hi>松印の年限にて四株の年限は推して</ab>
+<ab xml:id="c020R02" type="column" n="R02">合　弐百六拾七貫四百八拾三匁</ab>
+<ab xml:id="c020R03" type="column" n="R03">是より略<hi rend="bracketed">りやく</hi>して五株一備<hi rend="bracketed">そなへ</hi>に五年目<unclear>づゝを</unclear></ab>
+<ab xml:id="c020R04" type="column" n="R04">此年限<hi rend="bracketed">ねんげん</hi>は元株<hi rend="bracketed">もとかぶ</hi>松印の年限に<unclear>て</unclear>四株の年限は推して</ab>
 <ab xml:id="c020R05" type="column" n="R05">知るべし</ab>
 <ab xml:id="c020R06" type="column" n="R06">合　<hi rend="bracketed">三十年目</hi>四百拾四貫三百弐拾弐匁弐分</ab>
 <ab xml:id="c020R07" type="column" n="R07">合　<hi rend="bracketed">三十五年目</hi>六百拾貫八百弐拾六匁弐分</ab>
-<ab xml:id="c020R08" type="column" n="R08">合　<hi rend="bracketed">四十年目</hi>八百七拾三貫七百九拾弐匁九分</ab>
-<ab xml:id="c020R09" type="column" n="R09">合　<hi rend="bracketed">四十五年目</hi>千弐百弐拾五貫七百壱匁六分</ab>
-<ab xml:id="c020R10" type="column" n="R10">合　<hi rend="bracketed">五十年目</hi>千六百九拾六貫六百三拾五匁</ab>
-<ab xml:id="c020L01" type="column" n="L01">凡人として平常<hi rend="bracketed">つね〴〵</hi>の用ひ様<hi rend="bracketed">やう</hi>をよく女<hi rend="bracketed">め</hi>の子<hi rend="bracketed">こ</hi>算用<hi rend="bracketed">さんよう</hi>の桁<hi rend="bracketed">けた</hi>に</ab>
-<ab xml:id="c020L02" type="column" n="L02">入おきを虚<hi rend="bracketed">むな</hi>しくくらすときは安楽<hi rend="bracketed">あんらく</hi>にて寿<hi rend="bracketed">じゆ</hi>を経<hi rend="bracketed">へ</hi>る事</ab>
-<ab xml:id="c020L03" type="column" n="L03">にこゝろすべし中庸<hi rend="bracketed">ちうよう</hi>に人皆<hi rend="bracketed">ひとみな</hi>予<hi rend="bracketed">われ</hi>知ありといふ驅<hi rend="bracketed">くり</hi>て罟<hi rend="bracketed">こ</hi>擭<hi rend="bracketed">くわく</hi></ab>
-<ab xml:id="c020L04" type="column" n="L04">陷<hi rend="bracketed">かん</hi>阱<hi rend="bracketed">せい</hi>の中に納<hi rend="bracketed">い</hi>るゝといへども是を辟<hi rend="bracketed">さくる</hi>ことを知らざるなり人皆<hi rend="bracketed">ひとみな</hi></ab>
-<ab xml:id="c020L05" type="column" n="L05">予<hi rend="bracketed">われ</hi>知<hi rend="bracketed">ち</hi>ありといふ中庸を擇<hi rend="bracketed">えらん</hi>で期<hi rend="bracketed">き</hi>月<hi rend="bracketed">げつ</hi>も守<hi rend="bracketed">まも</hi>る事能<hi rend="bracketed">あた</hi>はず</ab>
-<ab xml:id="c020L06" type="column" n="L06">と養生<hi rend="bracketed">やうじやう</hi>を楽<hi rend="bracketed">たの</hi>しまぬ誰<hi rend="bracketed">たれ</hi>か長生<hi rend="bracketed">ちやうせい</hi>を悪<hi rend="bracketed">にく</hi>し貧窮<hi rend="bracketed">ひんきう</hi>を</ab>
-<ab xml:id="c020L07" type="column" n="L07">好まんや長生と富<hi rend="bracketed">とみ</hi>とを願ひながら不<hi rend="bracketed">ふ</hi>養生<hi rend="bracketed">やうじやう</hi>の罟<hi rend="bracketed">こ</hi></ab>
-<ab xml:id="c020L08" type="column" n="L08">擭<hi rend="bracketed">くわく</hi>陷<hi rend="bracketed">かん</hi>阱<hi rend="bracketed">せい</hi>の中をさけず奢<hi rend="bracketed">おごり</hi>をつゝしみ倹約<hi rend="bracketed">けんやく</hi>を期月も</ab>
-<ab xml:id="c020L09" type="column" n="L09">守る事能<hi rend="bracketed">あた</hi>はざるは何<hi rend="bracketed">なん</hi>ぞや勉<hi rend="bracketed">つとめ</hi>て心身口<hi rend="bracketed">しんしんこう</hi>三つの</ab>
+<ab xml:id="c020R08" type="column" n="R08">合　<hi rend="bracketed">四十年目</hi>八百七拾三貫七百九拾弐匁<unclear>五</unclear>分</ab>
+<ab xml:id="c020R09" type="column" n="R09">合　<hi rend="bracketed">四十五年目</hi>千<unclear>弐</unclear>百弐拾五貫七百壱匁六分</ab>
+<ab xml:id="c020R10" type="column" n="R10">合　<hi rend="bracketed">五十年目</hi>千六百<unclear>五</unclear>拾六貫六百三拾五匁</ab>
+<ab xml:id="c020L01" type="column" n="L01">凡人として平常<hi rend="bracketed">つね〴〵</hi>の用ひ様<hi rend="bracketed">やう</hi>よく女<hi rend="bracketed">め</hi>の子<hi rend="bracketed">こ</hi>算用<hi rend="bracketed">さんやう</hi>の桁<hi rend="bracketed">けた</hi><unclear>を</unclear></ab>
+<ab xml:id="c020L02" type="column" n="L02"><unclear>そろへ</unclear>を虚<hi rend="bracketed">むな</hi>しく<unclear>くらすときは</unclear>安楽<hi rend="bracketed">あんらく</hi>に<unclear>天</unclear>寿<hi rend="bracketed">じゆ</hi>を経<hi rend="bracketed">へ</hi>る事</ab>
+<ab xml:id="c020L03" type="column" n="L03"><unclear>こころ</unclear>べし中庸<hi rend="bracketed">ちうよう</hi>に人皆<hi rend="bracketed">ひとみな</hi>予<hi rend="bracketed">われ</hi>知<hi rend="bracketed">ち</hi>ありといふ<unclear>驅</unclear><hi rend="bracketed"><unclear>くり</unclear></hi>て罟<hi rend="bracketed">こ</hi>擭<hi rend="bracketed">くわく</hi></ab>
+<ab xml:id="c020L04" type="column" n="L04">陷<hi rend="bracketed">かん</hi>阱<hi rend="bracketed">せい</hi>の中に納<hi rend="bracketed">い</hi>れども<unclear>之</unclear>を辟<hi rend="bracketed">さくる</hi>事をしらず人皆<hi rend="bracketed">ひとみな</hi></ab>
+<ab xml:id="c020L05" type="column" n="L05">予<hi rend="bracketed">われ</hi>知<hi rend="bracketed">ち</hi>といふ中庸を擇<hi rend="bracketed">えらん</hi>で期<hi rend="bracketed">き</hi>月<hi rend="bracketed">げつ</hi>も守<hi rend="bracketed">まも</hi>る事能<hi rend="bracketed">あた</hi>はず</ab>
+<ab xml:id="c020L06" type="column" n="L06">と養生<hi rend="bracketed">やうじやう</hi>を<unclear>不志り</unclear>誰<hi rend="bracketed">たれ</hi>か長生<hi rend="bracketed">ちやうせい</hi>を悪<hi rend="bracketed">にく</hi><unclear>し</unclear>貧窮<hi rend="bracketed">ひんきう</hi>を</ab>
+<ab xml:id="c020L07" type="column" n="L07">好まんや長生と富<hi rend="bracketed">とみ</hi>とを<unclear>好み貧窮を悪まば</unclear>不<hi rend="bracketed">ふ</hi>養生<hi rend="bracketed">やうじやう</hi>の罟<hi rend="bracketed">こ</hi></ab>
+<ab xml:id="c020L08" type="column" n="L08">擭<hi rend="bracketed">くわく</hi>陷<hi rend="bracketed">かん</hi>阱<hi rend="bracketed">せい</hi>の中をさけて奢<hi rend="bracketed">おごり</hi>をつゝしみ倹約<hi rend="bracketed">けんやく</hi>を期月も</ab>
+<ab xml:id="c020L09" type="column" n="L09">守る事能<hi rend="bracketed">あた</hi>はざるは何<hi rend="bracketed">なん</hi>ぞや勉<hi rend="bracketed">つとめ</hi>て心身口<hi rend="bracketed">しんしんこう</hi><unclear>三つ</unclear>の</ab>
 <pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/20"/>
-<ab xml:id="c021R01" type="column" n="R01">養生<hi rend="bracketed">やうじやう</hi>をして<unclear>文飾</unclear><hi rend="bracketed">ぶんしよく</hi>をいましめ倹約<hi rend="bracketed">けんやく</hi>を守り修身<hi rend="bracketed">しうしん</hi>斉家<hi rend="bracketed">せいか</hi></ab>
-<ab xml:id="c021R02" type="column" n="R02">の道<hi rend="bracketed">みち</hi>を行ひ天賦<hi rend="bracketed">てんぷ</hi>の寿命<hi rend="bracketed">じゆめう</hi>をまつたうしめんと</ab>
-<ab xml:id="c021R03" type="column" n="R03">いふのみ予は元来<hi rend="bracketed">ぐわんらい</hi>文字<hi rend="bracketed">もんじ</hi>を知<hi rend="bracketed">し</hi>らずして頗<hi rend="bracketed">すこぶ</hi>る頑愚<hi rend="bracketed">ぐわんぐ</hi>なり</ab>
-<ab xml:id="c021R04" type="column" n="R04">しらべずに草稿<hi rend="bracketed">さうかう</hi>をとゝのへて僕<hi rend="bracketed">しもべ</hi>の人を云ふ</ab>
+<ab xml:id="c021R01" type="column" n="R01">養生<hi rend="bracketed">やうじやう</hi>をして<unclear>吝嗇</unclear><hi rend="bracketed"><unclear>りんしよく</unclear></hi>をいましめ倹約<hi rend="bracketed">けんやく</hi>をまもり修身<hi rend="bracketed">しうしん</hi>斉<hi rend="bracketed">せい</hi>家<hi rend="bracketed">か</hi></ab>
+<ab xml:id="c021R02" type="column" n="R02">の道<hi rend="bracketed">みち</hi>を行ひ天賦<hi rend="bracketed">てんぷ</hi>の寿命<hi rend="bracketed">じゆめう</hi>をまつたうせしめんと</ab>
+<ab xml:id="c021R03" type="column" n="R03">云ふのみ<unclear>予は</unclear>元来<hi rend="bracketed">ぐわんらい</hi>文字<hi rend="bracketed">もんじ</hi>を知<hi rend="bracketed">し</hi>らず頗<hi rend="bracketed">すこぶ</hi>る頑愚<hi rend="bracketed">ぐわんぐ</hi>なり</ab>
+<ab xml:id="c021R04" type="column" n="R04">しかれども童蒙<hi rend="bracketed">どうもう</hi>をひらく便<hi rend="bracketed">たより</hi>ならんと云爾</ab>
 <ab xml:id="c021R05" type="column" n="R05">旹天保四年癸巳六月　辻慶儀述</ab>
 <pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/21"/>
-<ab xml:id="c022R01" type="column" n="R01">養生<hi rend="bracketed">やうじやう</hi>をして<unclear>文飾</unclear><hi rend="bracketed">ぶんしよく</hi>をいましめ倹約<hi rend="bracketed">けんやく</hi>を守り修身<hi rend="bracketed">しうしん</hi>斉家<hi rend="bracketed">せいか</hi></ab>
-<ab xml:id="c022R02" type="column" n="R02">の道<hi rend="bracketed">みち</hi>を行ひ天賦<hi rend="bracketed">てんぷ</hi>の寿命<hi rend="bracketed">じゆめう</hi>をまつたうしめんと</ab>
-<ab xml:id="c022R03" type="column" n="R03">いふのみ予は元来<hi rend="bracketed">ぐわんらい</hi>文字<hi rend="bracketed">もんじ</hi>を知<hi rend="bracketed">し</hi>らずして頗<hi rend="bracketed">すこぶ</hi>る頑愚<hi rend="bracketed">ぐわんぐ</hi>なり</ab>
-<ab xml:id="c022R04" type="column" n="R04">しらべずに草稿<hi rend="bracketed">さうかう</hi>をとゝのへて僕<hi rend="bracketed">しもべ</hi>の人を云ふ</ab>
+<ab xml:id="c022R01" type="column" n="R01">養生<hi rend="bracketed">やうじやう</hi>をして<unclear>吝嗇</unclear><hi rend="bracketed"><unclear>りんしよく</unclear></hi>をいましめ倹約<hi rend="bracketed">けんやく</hi>をまもり修身<hi rend="bracketed">しうしん</hi>斉<hi rend="bracketed">せい</hi>家<hi rend="bracketed">か</hi></ab>
+<ab xml:id="c022R02" type="column" n="R02">の道<hi rend="bracketed">みち</hi>を行ひ天賦<hi rend="bracketed">てんぷ</hi>の寿命<hi rend="bracketed">じゆめう</hi>をまつたうせしめんと</ab>
+<ab xml:id="c022R03" type="column" n="R03">云ふのみ<unclear>予は</unclear>元来<hi rend="bracketed">ぐわんらい</hi>文字<hi rend="bracketed">もんじ</hi>を知<hi rend="bracketed">し</hi>らず頗<hi rend="bracketed">すこぶ</hi>る頑愚<hi rend="bracketed">ぐわんぐ</hi>なり</ab>
+<ab xml:id="c022R04" type="column" n="R04">しかれども童蒙<hi rend="bracketed">どうもう</hi>をひらく便<hi rend="bracketed">たより</hi>ならんと云爾</ab>
 <ab xml:id="c022R05" type="column" n="R05">旹天保四年癸巳六月　辻慶儀述</ab>
 <pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300054972/canvas/22"/></div></body></text></TEI>

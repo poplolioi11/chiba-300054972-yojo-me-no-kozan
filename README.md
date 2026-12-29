@@ -2,13 +2,13 @@
 
 《養生女の子算》是辻慶儀署名的江戶時代養生讀物，卷末紀年天保四年（1833）。序從《孝經》談起，正文引《中庸》，又用日常飲食、年歲和銀錢的算例說明養生觀念。千葉大學藏本 74202 的題簽、序題、卷首和館目保留不同寫法，可供研究日本醫學史、日用算術和假名閱讀。
 
-一冊 23 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。AI 初錄，尚未逐欄回圖覆核。疑讀另標，未經人工全文校訂。
+一冊 23 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。兩份獨立 AI 讀稿經逐欄回圖裁定，附校訂紀錄。疑讀另標，未經人工全文校訂。
 
 Yōjō me no kozan, signed 辻慶儀 and dated 1833, links health and longevity to the arithmetic of daily life in Edo Japan. Passages from the Classic of Filial Piety and the Doctrine of the Mean appear alongside examples involving food, age and money. Chiba University Library copy 74202 preserves several spellings of the title, making it useful for studying the reading of medical texts in Japanese.
 
-All 23 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Initial AI transcription, pending image review. Doubtful readings are marked. No full human collation.
+All 23 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Two independent AI readings checked against the image, with a decision log. Doubtful readings are marked. No full human collation.
 
-**v0.1.0** · [本版下載](https://github.com/poplolioi11/chiba-300054972-yojo-me-no-kozan/releases/tag/v0.1.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300054972) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300054972/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300054972-yojo-me-no-kozan)
+**v0.2.0** · [本版下載](https://github.com/poplolioi11/chiba-300054972-yojo-me-no-kozan/releases/tag/v0.2.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300054972) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300054972/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300054972-yojo-me-no-kozan)
 
 ## 閱讀與查證 · Reading and verification
 
@@ -30,20 +30,20 @@ To locate a column, join the two region tables on frame, side and observed_index
 
 - [版面索引](regions.tsv) 列各幅的圖像區域。x、y 自左上起算，w、h 為寬及高，按 view_width、view_height 與原圖尺寸的比例換算。observed_index 為獨立版面觀察順序。邊界是估計值。
 - The region index gives estimated rectangles in pixels on scaled views. It does not supply individual character coordinates.
-- [small-text.tsv](small-text.tsv) 列 794 段欄內成對的〔 〕，包括小標題、夾注及小字。小字與旁注保留原錄。start、end 以逐欄原字串 Unicode 碼位從零起算，含括號，終點不含。depth 1 為最外層，2 為其內的註記。欄內位置與讀序不推定為單字座標。
+- [small-text.tsv](small-text.tsv) 列 809 段欄內成對的〔 〕，包括小標題、夾注及小字。小字與旁注保留原錄。start、end 以逐欄原字串 Unicode 碼位從零起算，含括號，終點不含。depth 1 為最外層，2 為其內的註記。欄內位置與讀序不推定為單字座標。
 - This index covers paired brackets within a column, including short headings and annotations. Glosses and side notes retain their original readings. The offsets include the brackets and count Unicode code points from zero with an exclusive end. Nested notes have greater depth. Column positions do not specify individual glyph coordinates.
 
 ## 檔案與限制 · Files and limitations
 
 - [book.json](book.json) 與 [columns.tsv](columns.tsv) 保存逐欄文字。[book.tei.xml](book.tei.xml) 以 pb 標幅、ab 標欄或項目、hi 標欄內成對的〔 〕、unclear 標暫讀、gap 標未辨。XML 已解析及核對字串，未作專門 TEI schema 認證。
-- [uncertainty.tsv](uncertainty.tsv) 索引 25 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 38 則逐幅說明，兩表可重疊，不可相加為錯字數。
+- [uncertainty.tsv](uncertainty.tsv) 索引 340 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 279 則逐幅說明，兩表可重疊，不可相加為錯字數。
 - [frames.tsv](frames.tsv) links each IIIF canvas and the source image used for review. SHA-256 values describe those image bytes. [statistics.json](statistics.json) counts marked spans and notes separately.
-- 初錄版尚無覆核訂正表。 This initial edition has no review log.
+- [changes.json](changes.json) 列逐題處理與圖像定位，含保留及待核。對讀[初錄版](https://github.com/poplolioi11/chiba-300054972-yojo-me-no-kozan/tree/v0.1.0)。 The review log records editorial decisions, including unchanged and unresolved readings.
 - JSON and TSV retain the marked columns. TEI XML was parsed and checked against them without a formal TEI schema validation. The uncertainty index counts marked spans from offset zero within each column. Frame notes may overlap with those spans. Neither count measures errors.
 
 ## Methods
 
-<p>AI 依影像逐幅初錄。逐幅記錄左右面、直欄、旁訓和分段。題簽、序題、卷首與館目分列。重拍保留各幅記錄，連讀版依實際覆蓋範圍取一次。小註及紙片另核，不以計算結果取代原刻數字。</p><p>Initial AI transcription from the images. The images are indexed by opening, side and column. The cover slip, preface, opening title and catalogue form are recorded separately. Repeated views are preserved in the image sequence and counted once for reading. Small glosses and slips were examined separately. Printed numbers are not silently corrected by arithmetic.</p>
+<p>兩份獨立 AI 讀稿分開封存，逐幅對照原圖，保留校記與疑讀。逐幅記錄左右面、直欄、旁訓和分段。題簽、序題、卷首與館目分列。重拍保留各幅記錄，連讀版依實際覆蓋範圍取一次。小註及紙片另核，不以計算結果取代原刻數字。</p><p>Two independent AI readings were checked against the scans. Decisions and uncertainties are recorded. The images are indexed by opening, side and column. The cover slip, preface, opening title and catalogue form are recorded separately. Repeated views are preserved in the image sequence and counted once for reading. Small glosses and slips were examined separately. Printed numbers are not silently corrected by arithmetic.</p>
 
 ## Notes
 
@@ -53,6 +53,6 @@ To locate a column, join the two region tables on frame, side and observed_index
 
 ## 引用和訂正 · Citation and corrections
 
-曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《養生女の子算》（館目《養生めの子ざん》，辻慶儀，天保四年，千葉大學附屬圖書館亥鼻分館，國書 300054972） / Yōjō me no kozan — Health and Everyday Arithmetic in Edo Japan (1833, Chiba 74202)*. v0.1.0. GitHub. https://github.com/poplolioi11/chiba-300054972-yojo-me-no-kozan/releases/tag/v0.1.0
+曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《養生女の子算》（館目《養生めの子ざん》，辻慶儀，天保四年，千葉大學附屬圖書館亥鼻分館，國書 300054972） / Yōjō me no kozan — Health and Everyday Arithmetic in Edo Japan (1833, Chiba 74202)*. v0.2.0. GitHub. https://github.com/poplolioi11/chiba-300054972-yojo-me-no-kozan/releases/tag/v0.2.0
 
 請透過 [GitHub Issues](https://github.com/poplolioi11/chiba-300054972-yojo-me-no-kozan/issues) 提供版本、幅欄、現讀、建議讀法與原圖依據。Use the version URL and column ID to report a correction. See [rights](LICENSE.md).
